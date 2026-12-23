@@ -1,0 +1,24 @@
+name: New plate code
+description: A plate code that is missing from the list
+body:
+  - type: input
+    id: emirate
+    attributes:
+      label: Emirate
+      description: One of the seven
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Code
+      description: The letter or number beside the main number
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where it was announced
+      description: A link to the authority or to news
+    validations:
+      required: true

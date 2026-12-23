@@ -1,0 +1,34 @@
+name: Wrong answer
+description: A correct number is refused, or a wrong one passes
+body:
+  - type: markdown
+    attributes:
+      value: Please do not post a real person's number. Describe the form, or replace digits with X.
+  - type: input
+    id: kind
+    attributes:
+      label: Which check
+      description: For example Emirates ID, TRN, IBAN, phone, plate
+    validations:
+      required: true
+  - type: textarea
+    id: form
+    attributes:
+      label: What the number looks like
+      description: For example 784-19XX-XXXXXXX-X
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected and what you got
+      description: The result or the error code
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: A source, if you have one
+      description: An official page or document
+    validations:
+      required: false
