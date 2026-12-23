@@ -1,0 +1,7609 @@
+{
+ "about": "Shared test vectors of uae-validators (https://github.com/taza-ae/uae-validators). Built by tools/make_vectors.py; replayed by js/test and python/tests. Every identifier is made up. Field names are in snake_case; the JavaScript package returns the same fields in camelCase.",
+ "cases": [
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784199012345676"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784199012345676",
+    "formatted": "784-1990-1234567-6",
+    "year_block": "1990",
+    "serial": "1234567",
+    "check_digit": "6",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784-1990-1234567-6"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784199012345676",
+    "formatted": "784-1990-1234567-6",
+    "year_block": "1990",
+    "serial": "1234567",
+    "check_digit": "6",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784 1990 1234567 6"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784199012345676",
+    "formatted": "784-1990-1234567-6",
+    "year_block": "1990",
+    "serial": "1234567",
+    "check_digit": "6",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    " 784-1990-1234567-6 "
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784199012345676",
+    "formatted": "784-1990-1234567-6",
+    "year_block": "1990",
+    "serial": "1234567",
+    "check_digit": "6",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "٧٨٤-١٩٩٠-١٢٣٤٥٦٧-٦"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784199012345676",
+    "formatted": "784-1990-1234567-6",
+    "year_block": "1990",
+    "serial": "1234567",
+    "check_digit": "6",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "۷۸۴۱۹۹۰۱۲۳۴۵۶۷۶"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784199012345676",
+    "formatted": "784-1990-1234567-6",
+    "year_block": "1990",
+    "serial": "1234567",
+    "check_digit": "6",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "‏784-1990-1234567-6‎"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784199012345676",
+    "formatted": "784-1990-1234567-6",
+    "year_block": "1990",
+    "serial": "1234567",
+    "check_digit": "6",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784‑1990‑1234567‑6"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784199012345676",
+    "formatted": "784-1990-1234567-6",
+    "year_block": "1990",
+    "serial": "1234567",
+    "check_digit": "6",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784195000000018"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784195000000018",
+    "formatted": "784-1950-0000001-8",
+    "year_block": "1950",
+    "serial": "0000001",
+    "check_digit": "8",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784195000000018"
+   ],
+   "options": {
+    "check_digit": "require"
+   },
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784195000000018",
+    "formatted": "784-1950-0000001-8",
+    "year_block": "1950",
+    "serial": "0000001",
+    "check_digit": "8",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784197199999992"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784197199999992",
+    "formatted": "784-1971-9999999-2",
+    "year_block": "1971",
+    "serial": "9999999",
+    "check_digit": "2",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784197199999992"
+   ],
+   "options": {
+    "check_digit": "require"
+   },
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784197199999992",
+    "formatted": "784-1971-9999999-2",
+    "year_block": "1971",
+    "serial": "9999999",
+    "check_digit": "2",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784200000000008"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784200000000008",
+    "formatted": "784-2000-0000000-8",
+    "year_block": "2000",
+    "serial": "0000000",
+    "check_digit": "8",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784200000000008"
+   ],
+   "options": {
+    "check_digit": "require"
+   },
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784200000000008",
+    "formatted": "784-2000-0000000-8",
+    "year_block": "2000",
+    "serial": "0000000",
+    "check_digit": "8",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784201576543215"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784201576543215",
+    "formatted": "784-2015-7654321-5",
+    "year_block": "2015",
+    "serial": "7654321",
+    "check_digit": "5",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784201576543215"
+   ],
+   "options": {
+    "check_digit": "require"
+   },
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784201576543215",
+    "formatted": "784-2015-7654321-5",
+    "year_block": "2015",
+    "serial": "7654321",
+    "check_digit": "5",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784202455501233"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784202455501233",
+    "formatted": "784-2024-5550123-3",
+    "year_block": "2024",
+    "serial": "5550123",
+    "check_digit": "3",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784202455501233"
+   ],
+   "options": {
+    "check_digit": "require"
+   },
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784202455501233",
+    "formatted": "784-2024-5550123-3",
+    "year_block": "2024",
+    "serial": "5550123",
+    "check_digit": "3",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784190000000423"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784190000000423",
+    "formatted": "784-1900-0000042-3",
+    "year_block": "1900",
+    "serial": "0000042",
+    "check_digit": "3",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784190000000423"
+   ],
+   "options": {
+    "check_digit": "require"
+   },
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784190000000423",
+    "formatted": "784-1900-0000042-3",
+    "year_block": "1900",
+    "serial": "0000042",
+    "check_digit": "3",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784-1990-1234567-5"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784199012345675",
+    "formatted": "784-1990-1234567-5",
+    "year_block": "1990",
+    "serial": "1234567",
+    "check_digit": "5",
+    "luhn": false
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784-1990-1234567-5"
+   ],
+   "options": {
+    "check_digit": "require"
+   },
+   "out": {
+    "valid": false,
+    "error": "invalid_checksum",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784-1990-1234576-6"
+   ],
+   "options": {
+    "check_digit": "require"
+   },
+   "out": {
+    "valid": false,
+    "error": "invalid_checksum",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784-0000-1234567-6"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784000012345676",
+    "formatted": "784-0000-1234567-6",
+    "year_block": "0000",
+    "serial": "1234567",
+    "check_digit": "6",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784-2990-1234567-6"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784299012345676",
+    "formatted": "784-2990-1234567-6",
+    "year_block": "2990",
+    "serial": "1234567",
+    "check_digit": "6",
+    "luhn": false
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784-1945-1234567-0"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784194512345670",
+    "formatted": "784-1945-1234567-0",
+    "year_block": "1945",
+    "serial": "1234567",
+    "check_digit": "0",
+    "luhn": false
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    ""
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "   "
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784-1990-1234567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784-1990-1234567-61"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "7841990123456"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784-1990-12345A7-6"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784_1990_1234567_6"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "ID 784199012345676"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "682-1990-1234567-6"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_country_code",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "971-1990-1234567-6"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_country_code",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "000-0000-0000000-0"
+   ],
+   "out": {
+    "valid": false,
+    "error": "placeholder",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "111-1111-1111111-1"
+   ],
+   "out": {
+    "valid": false,
+    "error": "placeholder",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "222222222222222"
+   ],
+   "out": {
+    "valid": false,
+    "error": "placeholder",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "999-9999-9999999-9"
+   ],
+   "out": {
+    "valid": false,
+    "error": "placeholder",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "333-3333-3333333-3"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_country_code",
+    "value": null
+   }
+  },
+  {
+   "fn": "is_emirates_id",
+   "args": [
+    "784199012345676"
+   ],
+   "out": true
+  },
+  {
+   "fn": "is_emirates_id",
+   "args": [
+    "784-1990-1234567-5"
+   ],
+   "out": true
+  },
+  {
+   "fn": "is_emirates_id",
+   "args": [
+    "784-1990-1234567-5"
+   ],
+   "options": {
+    "check_digit": "require"
+   },
+   "out": false
+  },
+  {
+   "fn": "is_emirates_id",
+   "args": [
+    "12345"
+   ],
+   "out": false
+  },
+  {
+   "fn": "format_emirates_id",
+   "args": [
+    "784199012345676"
+   ],
+   "out": "784-1990-1234567-6"
+  },
+  {
+   "fn": "format_emirates_id",
+   "args": [
+    "784 1990 1234567 6"
+   ],
+   "out": "784-1990-1234567-6"
+  },
+  {
+   "fn": "format_emirates_id",
+   "args": [
+    "784-1990"
+   ],
+   "raises": true
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "784199012345676"
+   ],
+   "options": {
+    "check_digit": "strict"
+   },
+   "raises": true
+  },
+  {
+   "fn": "sample_emirates_id",
+   "args": [
+    1990,
+    1234567
+   ],
+   "out": "784199012345676"
+  },
+  {
+   "fn": "sample_emirates_id",
+   "args": [
+    2001,
+    7
+   ],
+   "out": "784200100000072"
+  },
+  {
+   "fn": "sample_emirates_id",
+   "args": [
+    19900,
+    1
+   ],
+   "raises": true
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "100012345300003"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "100012345300003",
+    "tin": "1000123453",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "1000-1234-5300-003"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "100012345300003",
+    "tin": "1000123453",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "100 012 345 300 003"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "100012345300003",
+    "tin": "1000123453",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "TRN 100012345300003"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "100012345300003",
+    "tin": "1000123453",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "TRN: 100012345300003"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "100012345300003",
+    "tin": "1000123453",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "TRN No. 100012345300003"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "100012345300003",
+    "tin": "1000123453",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "trn100012345300003"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "100012345300003",
+    "tin": "1000123453",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "١٠٠٠١٢٣٤٥٣٠٠٠٠٣"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "100012345300003",
+    "tin": "1000123453",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "100012345300003"
+   ],
+   "options": {
+    "check_digit": "require"
+   },
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "100012345300003",
+    "tin": "1000123453",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "100012345300003"
+   ],
+   "options": {
+    "vat_only": true
+   },
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "100012345300003",
+    "tin": "1000123453",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "100000001600003"
+   ],
+   "options": {
+    "check_digit": "require",
+    "vat_only": true
+   },
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "100000001600003",
+    "tin": "1000000016",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "199999999600003"
+   ],
+   "options": {
+    "check_digit": "require",
+    "vat_only": true
+   },
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "199999999600003",
+    "tin": "1999999996",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "102762020000003"
+   ],
+   "options": {
+    "check_digit": "require",
+    "vat_only": true
+   },
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "102762020000003",
+    "tin": "1027620200",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "140000000400003"
+   ],
+   "options": {
+    "check_digit": "require",
+    "vat_only": true
+   },
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "140000000400003",
+    "tin": "1400000004",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "187654321400003"
+   ],
+   "options": {
+    "check_digit": "require",
+    "vat_only": true
+   },
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "187654321400003",
+    "tin": "1876543214",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "100012345400003"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "100012345400003",
+    "tin": "1000123454",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": false
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "100012345400003"
+   ],
+   "options": {
+    "check_digit": "require"
+   },
+   "out": {
+    "valid": false,
+    "error": "invalid_checksum",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "100000000000003"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "100000000000003",
+    "tin": "1000000000",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": false
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "100000000000003"
+   ],
+   "options": {
+    "check_digit": "require"
+   },
+   "out": {
+    "valid": false,
+    "error": "invalid_checksum",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "100012345300001"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "100012345300001",
+    "tin": "1000123453",
+    "suffix": "00001",
+    "vat": false,
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "100012345300001"
+   ],
+   "options": {
+    "vat_only": true
+   },
+   "out": {
+    "valid": false,
+    "error": "not_vat",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "100012345300030"
+   ],
+   "options": {
+    "vat_only": true
+   },
+   "out": {
+    "valid": false,
+    "error": "not_vat",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "104987654300003"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "104987654300003",
+    "tin": "1049876543",
+    "suffix": "00003",
+    "vat": true,
+    "luhn": false
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    ""
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "TRN"
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "10001234530000"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "1000123453000033"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "1000123453"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "10001234530000A"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "AE100012345300003"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "200012345300003"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "000012345300003"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "784199012345676"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "is_trn",
+   "args": [
+    "100012345300003"
+   ],
+   "out": true
+  },
+  {
+   "fn": "is_trn",
+   "args": [
+    "100-1234"
+   ],
+   "out": false
+  },
+  {
+   "fn": "is_trn",
+   "args": [
+    "100012345400003"
+   ],
+   "options": {
+    "check_digit": "require"
+   },
+   "out": false
+  },
+  {
+   "fn": "format_trn",
+   "args": [
+    "TRN: 1000 1234 5300 003"
+   ],
+   "out": "100012345300003"
+  },
+  {
+   "fn": "format_trn",
+   "args": [
+    "12345"
+   ],
+   "raises": true
+  },
+  {
+   "fn": "validate_trn",
+   "args": [
+    "100012345300003"
+   ],
+   "options": {
+    "check_digit": "yes"
+   },
+   "raises": true
+  },
+  {
+   "fn": "sample_trn",
+   "args": [
+    12345
+   ],
+   "out": "100012345300003"
+  },
+  {
+   "fn": "sample_trn",
+   "args": [
+    "00000001"
+   ],
+   "out": "100000001600003"
+  },
+  {
+   "fn": "sample_trn",
+   "args": [
+    123456789
+   ],
+   "raises": true
+  },
+  {
+   "fn": "validate_tin",
+   "args": [
+    "1000123453"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "1000123453",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_tin",
+   "args": [
+    "TIN 1000123453"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "1000123453",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_tin",
+   "args": [
+    "1000123453"
+   ],
+   "options": {
+    "check_digit": "require"
+   },
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "1000123453",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_tin",
+   "args": [
+    "1000123454"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "1000123454",
+    "luhn": false
+   }
+  },
+  {
+   "fn": "validate_tin",
+   "args": [
+    "1000123454"
+   ],
+   "options": {
+    "check_digit": "require"
+   },
+   "out": {
+    "valid": false,
+    "error": "invalid_checksum",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_tin",
+   "args": [
+    ""
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_tin",
+   "args": [
+    "100012345"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_tin",
+   "args": [
+    "100012345300003"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_tin",
+   "args": [
+    "2000123453"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_tin",
+   "args": [
+    "10001234S3"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "is_tin",
+   "args": [
+    "1000123453"
+   ],
+   "out": true
+  },
+  {
+   "fn": "is_tin",
+   "args": [
+    "1000123454"
+   ],
+   "options": {
+    "check_digit": "require"
+   },
+   "out": false
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE070331234567890123456"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE070331234567890123456",
+    "formatted": "AE07 0331 2345 6789 0123 456",
+    "bank_code": "033",
+    "account": "1234567890123456"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE07 0331 2345 6789 0123 456"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE070331234567890123456",
+    "formatted": "AE07 0331 2345 6789 0123 456",
+    "bank_code": "033",
+    "account": "1234567890123456"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "ae07 0331 2345 6789 0123 456"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE070331234567890123456",
+    "formatted": "AE07 0331 2345 6789 0123 456",
+    "bank_code": "033",
+    "account": "1234567890123456"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE07-0331-2345-6789-0123-456"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE070331234567890123456",
+    "formatted": "AE07 0331 2345 6789 0123 456",
+    "bank_code": "033",
+    "account": "1234567890123456"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "IBAN AE07 0331 2345 6789 0123 456"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE070331234567890123456",
+    "formatted": "AE07 0331 2345 6789 0123 456",
+    "bank_code": "033",
+    "account": "1234567890123456"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "IBAN: AE070331234567890123456"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE070331234567890123456",
+    "formatted": "AE07 0331 2345 6789 0123 456",
+    "bank_code": "033",
+    "account": "1234567890123456"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE٠٧٠٣٣١٢٣٤٥٦٧٨٩٠١٢٣٤٥٦"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE070331234567890123456",
+    "formatted": "AE07 0331 2345 6789 0123 456",
+    "bank_code": "033",
+    "account": "1234567890123456"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "‪AE07 0331 2345 6789 0123 456‬"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE070331234567890123456",
+    "formatted": "AE07 0331 2345 6789 0123 456",
+    "bank_code": "033",
+    "account": "1234567890123456"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE07 0331 2345 6789 0123 456"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE070331234567890123456",
+    "formatted": "AE07 0331 2345 6789 0123 456",
+    "bank_code": "033",
+    "account": "1234567890123456"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE380260000001234567890"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE380260000001234567890",
+    "formatted": "AE38 0260 0000 0123 4567 890",
+    "bank_code": "026",
+    "account": "0000001234567890"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE630359999999999999999"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE630359999999999999999",
+    "formatted": "AE63 0359 9999 9999 9999 999",
+    "bank_code": "035",
+    "account": "9999999999999999"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE580030000000000000001"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE580030000000000000001",
+    "formatted": "AE58 0030 0000 0000 0000 001",
+    "bank_code": "003",
+    "account": "0000000000000001"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE440460123456789012345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE440460123456789012345",
+    "formatted": "AE44 0460 1234 5678 9012 345",
+    "bank_code": "046",
+    "account": "0123456789012345"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE630000000000000000000"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE630000000000000000000",
+    "formatted": "AE63 0000 0000 0000 0000 000",
+    "bank_code": "000",
+    "account": "0000000000000000"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE059991111222233334444"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE059991111222233334444",
+    "formatted": "AE05 9991 1112 2223 3334 444",
+    "bank_code": "999",
+    "account": "1111222233334444"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    ""
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "IBAN"
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE08 0331 2345 6789 0123 456"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_checksum",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE07 0331 2345 6789 0123 465"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_checksum",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE07 0332 2345 6789 0123 456"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_checksum",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE00 0331 2345 6789 0123 456"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_checksum",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE07 0331 2345 6789 0123 45"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE07 0331 2345 6789 0123 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE07"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE07 0331 2345 6789 0123 45X"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE07 0331 2345 6789 0123 45é"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "0331234567890123456"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "A1070331234567890123456"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "GB82 WEST 1234 5698 7654 32"
+   ],
+   "out": {
+    "valid": false,
+    "error": "not_uae",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "SA03 8000 0000 6080 1016 7519"
+   ],
+   "out": {
+    "valid": false,
+    "error": "not_uae",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "DE89 3704 0044 0532 0130 00"
+   ],
+   "out": {
+    "valid": false,
+    "error": "not_uae",
+    "value": null
+   }
+  },
+  {
+   "fn": "is_iban",
+   "args": [
+    "AE070331234567890123456"
+   ],
+   "out": true
+  },
+  {
+   "fn": "is_iban",
+   "args": [
+    "AE08 0331 2345 6789 0123 456"
+   ],
+   "out": false
+  },
+  {
+   "fn": "format_iban",
+   "args": [
+    "AE070331234567890123456"
+   ],
+   "out": "AE07 0331 2345 6789 0123 456"
+  },
+  {
+   "fn": "format_iban",
+   "args": [
+    "ae070331234567890123456"
+   ],
+   "out": "AE07 0331 2345 6789 0123 456"
+  },
+  {
+   "fn": "format_iban",
+   "args": [
+    "AE07"
+   ],
+   "raises": true
+  },
+  {
+   "fn": "compact_iban",
+   "args": [
+    "iban ae07 0331 2345 6789 0123 456"
+   ],
+   "out": "AE070331234567890123456"
+  },
+  {
+   "fn": "build_iban",
+   "args": [
+    "033",
+    "1234567890123456"
+   ],
+   "out": "AE070331234567890123456"
+  },
+  {
+   "fn": "build_iban",
+   "args": [
+    "026",
+    "1234567890"
+   ],
+   "out": "AE380260000001234567890"
+  },
+  {
+   "fn": "build_iban",
+   "args": [
+    "33",
+    "1234567890123456"
+   ],
+   "raises": true
+  },
+  {
+   "fn": "build_iban",
+   "args": [
+    "033",
+    "12345678901234567"
+   ],
+   "raises": true
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+971 50 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+971 50 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+971501234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+971501234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "00971501234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "00971501234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "00 971 50 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "00 971 50 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "0501234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "0501234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "050 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "050 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "050-123-4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "050-123-4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "050.123.4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "050.123.4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "(050) 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "(050) 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "501234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "501234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "50 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "50 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "971501234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "971501234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "971 50 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "971 50 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+971 (0)50 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+971 (0)50 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+971 (0) 50 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+971 (0) 50 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+9710501234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+9710501234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "9710501234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "9710501234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "tel:+971-50-123-4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "tel:+971-50-123-4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "TEL:+971501234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "TEL:+971501234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "٠٥٠ ١٢٣ ٤٥٦٧"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "٠٥٠ ١٢٣ ٤٥٦٧"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+٩٧١ ٥٠ ١٢٣ ٤٥٦٧"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+٩٧١ ٥٠ ١٢٣ ٤٥٦٧"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "۰۵۰۱۲۳۴۵۶۷"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "۰۵۰۱۲۳۴۵۶۷"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "‎+971 50 123 4567‎"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "‎+971 50 123 4567‎"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+971 50 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+971 50 123 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "  0501234567  "
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "  0501234567  "
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "050/1234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "050/1234567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971501234567",
+    "type": "mobile",
+    "national": "050 123 4567",
+    "international": "+971 50 123 4567",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "050 765 4321"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971507654321",
+    "type": "mobile",
+    "national": "050 765 4321",
+    "international": "+971 50 765 4321",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+971 50 000 0000"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971500000000",
+    "type": "mobile",
+    "national": "050 000 0000",
+    "international": "+971 50 000 0000",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "052 765 4321"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971527654321",
+    "type": "mobile",
+    "national": "052 765 4321",
+    "international": "+971 52 765 4321",
+    "prefix": "052",
+    "first_operator": "du"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+971 52 000 0000"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971520000000",
+    "type": "mobile",
+    "national": "052 000 0000",
+    "international": "+971 52 000 0000",
+    "prefix": "052",
+    "first_operator": "du"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "053 765 4321"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971537654321",
+    "type": "mobile",
+    "national": "053 765 4321",
+    "international": "+971 53 765 4321",
+    "prefix": "053",
+    "first_operator": "Virgin Mobile (EITC)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+971 53 000 0000"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971530000000",
+    "type": "mobile",
+    "national": "053 000 0000",
+    "international": "+971 53 000 0000",
+    "prefix": "053",
+    "first_operator": "Virgin Mobile (EITC)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "054 765 4321"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971547654321",
+    "type": "mobile",
+    "national": "054 765 4321",
+    "international": "+971 54 765 4321",
+    "prefix": "054",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+971 54 000 0000"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971540000000",
+    "type": "mobile",
+    "national": "054 000 0000",
+    "international": "+971 54 000 0000",
+    "prefix": "054",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "055 765 4321"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971557654321",
+    "type": "mobile",
+    "national": "055 765 4321",
+    "international": "+971 55 765 4321",
+    "prefix": "055",
+    "first_operator": "du"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+971 55 000 0000"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971550000000",
+    "type": "mobile",
+    "national": "055 000 0000",
+    "international": "+971 55 000 0000",
+    "prefix": "055",
+    "first_operator": "du"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "056 765 4321"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971567654321",
+    "type": "mobile",
+    "national": "056 765 4321",
+    "international": "+971 56 765 4321",
+    "prefix": "056",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+971 56 000 0000"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971560000000",
+    "type": "mobile",
+    "national": "056 000 0000",
+    "international": "+971 56 000 0000",
+    "prefix": "056",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "058 765 4321"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971587654321",
+    "type": "mobile",
+    "national": "058 765 4321",
+    "international": "+971 58 765 4321",
+    "prefix": "058",
+    "first_operator": "du"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+971 58 000 0000"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971580000000",
+    "type": "mobile",
+    "national": "058 000 0000",
+    "international": "+971 58 000 0000",
+    "prefix": "058",
+    "first_operator": "du"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "051 765 4321"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+971 51 765 4321"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "057 765 4321"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+971 57 765 4321"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "059 765 4321"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "+971 59 765 4321"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "02 234 5678"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97122345678",
+    "type": "landline",
+    "national": "02 234 5678",
+    "international": "+971 2 234 5678",
+    "area_code": "02",
+    "area": "Abu Dhabi",
+    "emirates": [
+     "AE-AZ"
+    ]
+   }
+  },
+  {
+   "fn": "validate_landline",
+   "args": [
+    "+971 2 876 5432"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97128765432",
+    "type": "landline",
+    "national": "02 876 5432",
+    "international": "+971 2 876 5432",
+    "area_code": "02",
+    "area": "Abu Dhabi",
+    "emirates": [
+     "AE-AZ"
+    ]
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "02 123 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "02 923 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "02 023 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "03 234 5678"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97132345678",
+    "type": "landline",
+    "national": "03 234 5678",
+    "international": "+971 3 234 5678",
+    "area_code": "03",
+    "area": "Al Ain",
+    "emirates": [
+     "AE-AZ"
+    ]
+   }
+  },
+  {
+   "fn": "validate_landline",
+   "args": [
+    "+971 3 876 5432"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97138765432",
+    "type": "landline",
+    "national": "03 876 5432",
+    "international": "+971 3 876 5432",
+    "area_code": "03",
+    "area": "Al Ain",
+    "emirates": [
+     "AE-AZ"
+    ]
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "03 123 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "03 923 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "03 023 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "04 234 5678"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97142345678",
+    "type": "landline",
+    "national": "04 234 5678",
+    "international": "+971 4 234 5678",
+    "area_code": "04",
+    "area": "Dubai",
+    "emirates": [
+     "AE-DU"
+    ]
+   }
+  },
+  {
+   "fn": "validate_landline",
+   "args": [
+    "+971 4 876 5432"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97148765432",
+    "type": "landline",
+    "national": "04 876 5432",
+    "international": "+971 4 876 5432",
+    "area_code": "04",
+    "area": "Dubai",
+    "emirates": [
+     "AE-DU"
+    ]
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "04 123 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "04 923 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "04 023 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "06 234 5678"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97162345678",
+    "type": "landline",
+    "national": "06 234 5678",
+    "international": "+971 6 234 5678",
+    "area_code": "06",
+    "area": "West Coast (Sharjah, Ajman and Umm Al Quwain)",
+    "emirates": [
+     "AE-SH",
+     "AE-AJ",
+     "AE-UQ"
+    ]
+   }
+  },
+  {
+   "fn": "validate_landline",
+   "args": [
+    "+971 6 876 5432"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97168765432",
+    "type": "landline",
+    "national": "06 876 5432",
+    "international": "+971 6 876 5432",
+    "area_code": "06",
+    "area": "West Coast (Sharjah, Ajman and Umm Al Quwain)",
+    "emirates": [
+     "AE-SH",
+     "AE-AJ",
+     "AE-UQ"
+    ]
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "06 123 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "06 923 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "06 023 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "07 234 5678"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97172345678",
+    "type": "landline",
+    "national": "07 234 5678",
+    "international": "+971 7 234 5678",
+    "area_code": "07",
+    "area": "Ras Al Khaimah",
+    "emirates": [
+     "AE-RK"
+    ]
+   }
+  },
+  {
+   "fn": "validate_landline",
+   "args": [
+    "+971 7 876 5432"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97178765432",
+    "type": "landline",
+    "national": "07 876 5432",
+    "international": "+971 7 876 5432",
+    "area_code": "07",
+    "area": "Ras Al Khaimah",
+    "emirates": [
+     "AE-RK"
+    ]
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "07 123 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "07 923 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "07 023 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "09 234 5678"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97192345678",
+    "type": "landline",
+    "national": "09 234 5678",
+    "international": "+971 9 234 5678",
+    "area_code": "09",
+    "area": "East Coast (Fujairah)",
+    "emirates": [
+     "AE-FU"
+    ]
+   }
+  },
+  {
+   "fn": "validate_landline",
+   "args": [
+    "+971 9 876 5432"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97198765432",
+    "type": "landline",
+    "national": "09 876 5432",
+    "international": "+971 9 876 5432",
+    "area_code": "09",
+    "area": "East Coast (Fujairah)",
+    "emirates": [
+     "AE-FU"
+    ]
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "09 123 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "09 923 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "09 023 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "04 234 5678"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97142345678",
+    "type": "landline",
+    "national": "04 234 5678",
+    "international": "+971 4 234 5678",
+    "area_code": "04",
+    "area": "Dubai",
+    "emirates": [
+     "AE-DU"
+    ]
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+971 4 234 5678"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97142345678",
+    "type": "landline",
+    "national": "04 234 5678",
+    "international": "+971 4 234 5678",
+    "area_code": "04",
+    "area": "Dubai",
+    "emirates": [
+     "AE-DU"
+    ]
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+971 (0)4 234 5678"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97142345678",
+    "type": "landline",
+    "national": "04 234 5678",
+    "international": "+971 4 234 5678",
+    "area_code": "04",
+    "area": "Dubai",
+    "emirates": [
+     "AE-DU"
+    ]
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "0097142345678"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97142345678",
+    "type": "landline",
+    "national": "04 234 5678",
+    "international": "+971 4 234 5678",
+    "area_code": "04",
+    "area": "Dubai",
+    "emirates": [
+     "AE-DU"
+    ]
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "42345678"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97142345678",
+    "type": "landline",
+    "national": "04 234 5678",
+    "international": "+971 4 234 5678",
+    "area_code": "04",
+    "area": "Dubai",
+    "emirates": [
+     "AE-DU"
+    ]
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "97142345678"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97142345678",
+    "type": "landline",
+    "national": "04 234 5678",
+    "international": "+971 4 234 5678",
+    "area_code": "04",
+    "area": "Dubai",
+    "emirates": [
+     "AE-DU"
+    ]
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+971 04 234 5678"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97142345678",
+    "type": "landline",
+    "national": "04 234 5678",
+    "international": "+971 4 234 5678",
+    "area_code": "04",
+    "area": "Dubai",
+    "emirates": [
+     "AE-DU"
+    ]
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "97122345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97197122345",
+    "type": "landline",
+    "national": "09 712 2345",
+    "international": "+971 9 712 2345",
+    "area_code": "09",
+    "area": "East Coast (Fujairah)",
+    "emirates": [
+     "AE-FU"
+    ]
+   }
+  },
+  {
+   "fn": "validate_landline",
+   "args": [
+    "09 712 2345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97197122345",
+    "type": "landline",
+    "national": "09 712 2345",
+    "international": "+971 9 712 2345",
+    "area_code": "09",
+    "area": "East Coast (Fujairah)",
+    "emirates": [
+     "AE-FU"
+    ]
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "01 234 5678"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "05 234 5678"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "08 234 5678"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "800 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97180012345",
+    "type": "toll_free",
+    "national": "800 12345",
+    "international": "+971 800 12345"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "80012"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97180012",
+    "type": "toll_free",
+    "national": "800 12",
+    "international": "+971 800 12"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "800 123456789"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971800123456789",
+    "type": "toll_free",
+    "national": "800 123456789",
+    "international": "+971 800 123456789"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+971 800 4567"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+9718004567",
+    "type": "toll_free",
+    "national": "800 4567",
+    "international": "+971 800 4567"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "0800 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+97180012345",
+    "type": "toll_free",
+    "national": "800 12345",
+    "international": "+971 800 12345"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "8001"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "800 1234567890"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "600 212345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971600212345",
+    "type": "fixed_cost",
+    "national": "600 212345",
+    "international": "+971 600 212345"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "600 5 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971600512345",
+    "type": "fixed_cost",
+    "national": "600 512345",
+    "international": "+971 600 512345"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "600 312345"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "600 21234"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "400 212345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971400212345",
+    "type": "free_access",
+    "national": "400 2 12345",
+    "international": "+971 400 2 12345"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "700 012345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971700012345",
+    "type": "shared_cost",
+    "national": "700 0 12345",
+    "international": "+971 700 0 12345"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "700 512345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971700512345",
+    "type": "shared_cost",
+    "national": "700 5 12345",
+    "international": "+971 700 5 12345"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "700 112345"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "900 012345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971900012345",
+    "type": "premium",
+    "national": "900 0 12345",
+    "international": "+971 900 0 12345"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "900 212345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971900212345",
+    "type": "premium",
+    "national": "900 2 12345",
+    "international": "+971 900 2 12345"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "900 112345"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "200 012345"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "500 012345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "+971500012345",
+    "type": "mobile",
+    "national": "050 001 2345",
+    "international": "+971 50 001 2345",
+    "prefix": "050",
+    "first_operator": "e& (Etisalat)"
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+44 20 7946 0958"
+   ],
+   "out": {
+    "valid": false,
+    "error": "not_uae",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+966 50 123 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "not_uae",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+1 212 555 0123"
+   ],
+   "out": {
+    "valid": false,
+    "error": "not_uae",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "0044 20 7946 0958"
+   ],
+   "out": {
+    "valid": false,
+    "error": "not_uae",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+97"
+   ],
+   "out": {
+    "valid": false,
+    "error": "not_uae",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    ""
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "   "
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "050 123 456"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "050 123 45678"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+971 50 123 456"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+971"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "04 234 567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "04 234 56789"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "050 123 4567 ext 12"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "050-123-456O"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "call me"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "+971+501234567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "050 123 4567;ext=1"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "123"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_phone",
+   "args": [
+    "999"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "04 234 5678"
+   ],
+   "out": {
+    "valid": false,
+    "error": "not_mobile",
+    "value": null,
+    "type": "landline"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    "800 12345"
+   ],
+   "out": {
+    "valid": false,
+    "error": "not_mobile",
+    "value": null,
+    "type": "toll_free"
+   }
+  },
+  {
+   "fn": "validate_mobile",
+   "args": [
+    ""
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_landline",
+   "args": [
+    "050 123 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "not_landline",
+    "value": null,
+    "type": "mobile"
+   }
+  },
+  {
+   "fn": "validate_landline",
+   "args": [
+    "600 512345"
+   ],
+   "out": {
+    "valid": false,
+    "error": "not_landline",
+    "value": null,
+    "type": "fixed_cost"
+   }
+  },
+  {
+   "fn": "validate_landline",
+   "args": [
+    "04 123 4567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_prefix",
+    "value": null
+   }
+  },
+  {
+   "fn": "is_phone",
+   "args": [
+    "050 123 4567"
+   ],
+   "out": true
+  },
+  {
+   "fn": "is_phone",
+   "args": [
+    "051 123 4567"
+   ],
+   "out": false
+  },
+  {
+   "fn": "is_mobile",
+   "args": [
+    "050 123 4567"
+   ],
+   "out": true
+  },
+  {
+   "fn": "is_mobile",
+   "args": [
+    "04 234 5678"
+   ],
+   "out": false
+  },
+  {
+   "fn": "is_landline",
+   "args": [
+    "04 234 5678"
+   ],
+   "out": true
+  },
+  {
+   "fn": "is_landline",
+   "args": [
+    "050 123 4567"
+   ],
+   "out": false
+  },
+  {
+   "fn": "format_phone",
+   "args": [
+    "0501234567"
+   ],
+   "out": "+971 50 123 4567"
+  },
+  {
+   "fn": "format_phone",
+   "args": [
+    "0501234567",
+    "international"
+   ],
+   "out": "+971 50 123 4567"
+  },
+  {
+   "fn": "format_phone",
+   "args": [
+    "0501234567",
+    "e164"
+   ],
+   "out": "+971501234567"
+  },
+  {
+   "fn": "format_phone",
+   "args": [
+    "+971501234567",
+    "national"
+   ],
+   "out": "050 123 4567"
+  },
+  {
+   "fn": "format_phone",
+   "args": [
+    "+971501234567",
+    "rfc3966"
+   ],
+   "out": "tel:+971-50-123-4567"
+  },
+  {
+   "fn": "format_phone",
+   "args": [
+    "042345678",
+    "international"
+   ],
+   "out": "+971 4 234 5678"
+  },
+  {
+   "fn": "format_phone",
+   "args": [
+    "+97142345678",
+    "national"
+   ],
+   "out": "04 234 5678"
+  },
+  {
+   "fn": "format_phone",
+   "args": [
+    "80012345",
+    "national"
+   ],
+   "out": "800 12345"
+  },
+  {
+   "fn": "format_phone",
+   "args": [
+    "80012345",
+    "international"
+   ],
+   "out": "+971 800 12345"
+  },
+  {
+   "fn": "format_phone",
+   "args": [
+    "600512345",
+    "national"
+   ],
+   "out": "600 512345"
+  },
+  {
+   "fn": "format_phone",
+   "args": [
+    "700012345",
+    "national"
+   ],
+   "out": "700 0 12345"
+  },
+  {
+   "fn": "format_phone",
+   "args": [
+    "900212345",
+    "international"
+   ],
+   "out": "+971 900 2 12345"
+  },
+  {
+   "fn": "format_phone",
+   "args": [
+    "051 123 4567"
+   ],
+   "raises": true
+  },
+  {
+   "fn": "format_phone",
+   "args": [
+    "0501234567",
+    "pretty"
+   ],
+   "raises": true
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "A",
+    "12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Dubai A 12345",
+    "emirate": "AE-DU",
+    "code": "A",
+    "number": "12345",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "AA",
+    "1234"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Dubai AA 1234",
+    "emirate": "AE-DU",
+    "code": "AA",
+    "number": "1234",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "DXB",
+    "aa",
+    "1"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Dubai AA 1",
+    "emirate": "AE-DU",
+    "code": "AA",
+    "number": "1",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "AE-DU",
+    "Z",
+    "99999"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Dubai Z 99999",
+    "emirate": "AE-DU",
+    "code": "Z",
+    "number": "99999",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "دبي",
+    "B",
+    "١٢٣"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Dubai B 123",
+    "emirate": "AE-DU",
+    "code": "B",
+    "number": "123",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "",
+    "12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Dubai 12345",
+    "emirate": "AE-DU",
+    "code": "",
+    "number": "12345",
+    "known_code": null,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    null,
+    "12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Dubai 12345",
+    "emirate": "AE-DU",
+    "code": "",
+    "number": "12345",
+    "known_code": null,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "A",
+    "00123"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Dubai A 123",
+    "emirate": "AE-DU",
+    "code": "A",
+    "number": "123",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "A",
+    123
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Dubai A 123",
+    "emirate": "AE-DU",
+    "code": "A",
+    "number": "123",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "QQ",
+    "77"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Dubai QQ 77",
+    "emirate": "AE-DU",
+    "code": "QQ",
+    "number": "77",
+    "known_code": false,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "QQ",
+    "77"
+   ],
+   "options": {
+    "strict": true
+   },
+   "out": {
+    "valid": false,
+    "error": "unknown_code",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "AA",
+    "77"
+   ],
+   "options": {
+    "strict": true
+   },
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Dubai AA 77",
+    "emirate": "AE-DU",
+    "code": "AA",
+    "number": "77",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "",
+    "77"
+   ],
+   "options": {
+    "strict": true
+   },
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Dubai 77",
+    "emirate": "AE-DU",
+    "code": "",
+    "number": "77",
+    "known_code": null,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Abu Dhabi",
+    "5",
+    "12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Abu Dhabi 5 12345",
+    "emirate": "AE-AZ",
+    "code": "5",
+    "number": "12345",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "AUH",
+    "17",
+    "1"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Abu Dhabi 17 1",
+    "emirate": "AE-AZ",
+    "code": "17",
+    "number": "1",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "أبوظبي",
+    "50",
+    "50"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Abu Dhabi 50 50",
+    "emirate": "AE-AZ",
+    "code": "50",
+    "number": "50",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Abu Dhabi",
+    "AD 5",
+    "12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Abu Dhabi 5 12345",
+    "emirate": "AE-AZ",
+    "code": "5",
+    "number": "12345",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Abu Dhabi",
+    "05",
+    "12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Abu Dhabi 5 12345",
+    "emirate": "AE-AZ",
+    "code": "5",
+    "number": "12345",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Abu Dhabi",
+    "Category 11",
+    "999"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Abu Dhabi 11 999",
+    "emirate": "AE-AZ",
+    "code": "11",
+    "number": "999",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Abu Dhabi",
+    "",
+    "12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Abu Dhabi 12345",
+    "emirate": "AE-AZ",
+    "code": "",
+    "number": "12345",
+    "known_code": null,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Abu Dhabi",
+    "99",
+    "1"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Abu Dhabi 99 1",
+    "emirate": "AE-AZ",
+    "code": "99",
+    "number": "1",
+    "known_code": false,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Abu Dhabi",
+    "99",
+    "1"
+   ],
+   "options": {
+    "strict": true
+   },
+   "out": {
+    "valid": false,
+    "error": "unknown_code",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Sharjah",
+    "3",
+    "45678"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Sharjah 3 45678",
+    "emirate": "AE-SH",
+    "code": "3",
+    "number": "45678",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "SHJ",
+    "SHJ 2",
+    "100"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Sharjah 2 100",
+    "emirate": "AE-SH",
+    "code": "2",
+    "number": "100",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Sharjah",
+    "",
+    "45678"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Sharjah 45678",
+    "emirate": "AE-SH",
+    "code": "",
+    "number": "45678",
+    "known_code": null,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Ajman",
+    "H",
+    "5555"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Ajman H 5555",
+    "emirate": "AE-AJ",
+    "code": "H",
+    "number": "5555",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Umm Al Quwain",
+    "X",
+    "10"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Umm Al Quwain X 10",
+    "emirate": "AE-UQ",
+    "code": "X",
+    "number": "10",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "UAQ",
+    "a",
+    "12"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Umm Al Quwain A 12",
+    "emirate": "AE-UQ",
+    "code": "A",
+    "number": "12",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Ras Al Khaimah",
+    "V",
+    "7"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Ras Al Khaimah V 7",
+    "emirate": "AE-RK",
+    "code": "V",
+    "number": "7",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "RAK",
+    "",
+    "7000"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Ras Al Khaimah 7000",
+    "emirate": "AE-RK",
+    "code": "",
+    "number": "7000",
+    "known_code": null,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Fujairah",
+    "M",
+    "31313"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Fujairah M 31313",
+    "emirate": "AE-FU",
+    "code": "M",
+    "number": "31313",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "الفجيرة",
+    "K",
+    "9"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "Fujairah K 9",
+    "emirate": "AE-FU",
+    "code": "K",
+    "number": "9",
+    "known_code": true,
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Bahrain",
+    "A",
+    "1"
+   ],
+   "out": {
+    "valid": false,
+    "error": "unknown_emirate",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "",
+    "A",
+    "1"
+   ],
+   "out": {
+    "valid": false,
+    "error": "unknown_emirate",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "7",
+    "12345"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_code",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "AAA",
+    "12345"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_code",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "A1",
+    "12345"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_code",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "أ",
+    "12345"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_code",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Abu Dhabi",
+    "A",
+    "12345"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_code",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Abu Dhabi",
+    "123",
+    "12345"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_code",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Abu Dhabi",
+    "0",
+    "12345"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_code",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Sharjah",
+    "B",
+    "1"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_code",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "A",
+    "123456"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_number",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "A",
+    "0"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_number",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "A",
+    "00000"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_number",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "A",
+    ""
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_number",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_plate",
+   "args": [
+    "Dubai",
+    "A",
+    "12A"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_number",
+    "value": null
+   }
+  },
+  {
+   "fn": "is_plate",
+   "args": [
+    "Dubai",
+    "A",
+    "12345"
+   ],
+   "out": true
+  },
+  {
+   "fn": "is_plate",
+   "args": [
+    "Dubai",
+    "A",
+    "123456"
+   ],
+   "out": false
+  },
+  {
+   "fn": "is_plate",
+   "args": [
+    "Ajman",
+    "Z",
+    "5"
+   ],
+   "out": true
+  },
+  {
+   "fn": "is_plate",
+   "args": [
+    "Ajman",
+    "Z",
+    "5"
+   ],
+   "options": {
+    "strict": true
+   },
+   "out": false
+  },
+  {
+   "fn": "format_plate",
+   "args": [
+    "dxb",
+    "aa",
+    "0012"
+   ],
+   "out": "Dubai AA 12"
+  },
+  {
+   "fn": "format_plate",
+   "args": [
+    "Dubai",
+    "AA",
+    "12",
+    "ar"
+   ],
+   "out": "دبي AA 12"
+  },
+  {
+   "fn": "format_plate",
+   "args": [
+    "Abu Dhabi",
+    "5",
+    "12345",
+    "ar"
+   ],
+   "out": "أبوظبي 5 12345"
+  },
+  {
+   "fn": "format_plate",
+   "args": [
+    "Dubai",
+    "A",
+    "123456"
+   ],
+   "raises": true
+  },
+  {
+   "fn": "plate_codes",
+   "args": [
+    "Sharjah"
+   ],
+   "out": {
+    "emirate": "AE-SH",
+    "code_shape": "digits",
+    "codes": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "seen_once": [
+     "7"
+    ],
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "plate_codes",
+   "args": [
+    "Ajman"
+   ],
+   "out": {
+    "emirate": "AE-AJ",
+    "code_shape": "letters",
+    "codes": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F",
+     "H",
+     "K"
+    ],
+    "seen_once": [],
+    "as_of": "2026-12-23"
+   }
+  },
+  {
+   "fn": "plate_codes",
+   "args": [
+    "Oman"
+   ],
+   "out": null
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "P.O. Box 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "PO Box 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "P.O.Box 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "PO Box: 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "P O Box 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "POB 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "P.O.B. 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "Post Office Box 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "Box 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "po box no. 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "P.O. Box No 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "P.O. Box #12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "ص.ب 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "ص. ب. 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "ص ب ١٢٣٤٥"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "صندوق بريد 12345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "صندوق البريد رقم ١٢٣٤٥"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "012345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "12 345"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    " 12345 "
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "12345",
+    "formatted": "P.O. Box 12345",
+    "formatted_ar": "ص.ب 12345"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "1"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "1",
+    "formatted": "P.O. Box 1",
+    "formatted_ar": "ص.ب 1"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "P.O. Box 999999"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "999999",
+    "formatted": "P.O. Box 999999",
+    "formatted_ar": "ص.ب 999999"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "P.O. Box 500001"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "500001",
+    "formatted": "P.O. Box 500001",
+    "formatted_ar": "ص.ب 500001"
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    ""
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "P.O. Box"
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "ص.ب"
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "0"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_number",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "P.O. Box 0000"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_number",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "1234567"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "P.O. Box 12345678"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "12345 Dubai"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "P.O. Box 12A45"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "Flat 12"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_po_box",
+   "args": [
+    "12-345"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "is_po_box",
+   "args": [
+    "P.O. Box 12345"
+   ],
+   "out": true
+  },
+  {
+   "fn": "is_po_box",
+   "args": [
+    "Flat 12"
+   ],
+   "out": false
+  },
+  {
+   "fn": "format_po_box",
+   "args": [
+    "12345"
+   ],
+   "out": "P.O. Box 12345"
+  },
+  {
+   "fn": "format_po_box",
+   "args": [
+    "po box 012345",
+    "en"
+   ],
+   "out": "P.O. Box 12345"
+  },
+  {
+   "fn": "format_po_box",
+   "args": [
+    "P.O. Box 12345",
+    "ar"
+   ],
+   "out": "ص.ب 12345"
+  },
+  {
+   "fn": "format_po_box",
+   "args": [
+    "Flat 12"
+   ],
+   "raises": true
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Abu Dhabi"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "abu dhabi"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "ABU DHABI"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Abu-Dhabi"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "AbuDhabi"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "AE-AZ"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "ae-az"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "AZ"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "AUH"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "auh"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Abu Zaby"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Abū Z̧aby"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "أبوظبي"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "أبو ظبي"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "ابوظبي"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "ابو ظبي"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "إمارة أبوظبي"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Emirate of Abu Dhabi"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Abu Dhabi Emirate"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Dubai"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-DU",
+    "abbr": "DXB",
+    "en": "Dubai",
+    "ar": "دبي",
+    "area_codes": [
+     "4"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "dubai"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-DU",
+    "abbr": "DXB",
+    "en": "Dubai",
+    "ar": "دبي",
+    "area_codes": [
+     "4"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "DUBAI"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-DU",
+    "abbr": "DXB",
+    "en": "Dubai",
+    "ar": "دبي",
+    "area_codes": [
+     "4"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    " Dubai "
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-DU",
+    "abbr": "DXB",
+    "en": "Dubai",
+    "ar": "دبي",
+    "area_codes": [
+     "4"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "AE-DU"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-DU",
+    "abbr": "DXB",
+    "en": "Dubai",
+    "ar": "دبي",
+    "area_codes": [
+     "4"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "DU"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-DU",
+    "abbr": "DXB",
+    "en": "Dubai",
+    "ar": "دبي",
+    "area_codes": [
+     "4"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "DXB"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-DU",
+    "abbr": "DXB",
+    "en": "Dubai",
+    "ar": "دبي",
+    "area_codes": [
+     "4"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Dubayy"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-DU",
+    "abbr": "DXB",
+    "en": "Dubai",
+    "ar": "دبي",
+    "area_codes": [
+     "4"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "دبي"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-DU",
+    "abbr": "DXB",
+    "en": "Dubai",
+    "ar": "دبي",
+    "area_codes": [
+     "4"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "دبى"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-DU",
+    "abbr": "DXB",
+    "en": "Dubai",
+    "ar": "دبي",
+    "area_codes": [
+     "4"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "إمارة دبي"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-DU",
+    "abbr": "DXB",
+    "en": "Dubai",
+    "ar": "دبي",
+    "area_codes": [
+     "4"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Emirate of Dubai"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-DU",
+    "abbr": "DXB",
+    "en": "Dubai",
+    "ar": "دبي",
+    "area_codes": [
+     "4"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "The Emirate of Dubai"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-DU",
+    "abbr": "DXB",
+    "en": "Dubai",
+    "ar": "دبي",
+    "area_codes": [
+     "4"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Sharjah"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-SH",
+    "abbr": "SHJ",
+    "en": "Sharjah",
+    "ar": "الشارقة",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "SHJ"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-SH",
+    "abbr": "SHJ",
+    "en": "Sharjah",
+    "ar": "الشارقة",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "AE-SH"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-SH",
+    "abbr": "SHJ",
+    "en": "Sharjah",
+    "ar": "الشارقة",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "SH"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-SH",
+    "abbr": "SHJ",
+    "en": "Sharjah",
+    "ar": "الشارقة",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Ash Shariqah"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-SH",
+    "abbr": "SHJ",
+    "en": "Sharjah",
+    "ar": "الشارقة",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Ash Shāriqah"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-SH",
+    "abbr": "SHJ",
+    "en": "Sharjah",
+    "ar": "الشارقة",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Al Shariqah"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-SH",
+    "abbr": "SHJ",
+    "en": "Sharjah",
+    "ar": "الشارقة",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "الشارقة"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-SH",
+    "abbr": "SHJ",
+    "en": "Sharjah",
+    "ar": "الشارقة",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "الشارقه"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-SH",
+    "abbr": "SHJ",
+    "en": "Sharjah",
+    "ar": "الشارقة",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "شارقة"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-SH",
+    "abbr": "SHJ",
+    "en": "Sharjah",
+    "ar": "الشارقة",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "إمارة الشارقة"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-SH",
+    "abbr": "SHJ",
+    "en": "Sharjah",
+    "ar": "الشارقة",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Ajman"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AJ",
+    "abbr": "AJM",
+    "en": "Ajman",
+    "ar": "عجمان",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "AJM"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AJ",
+    "abbr": "AJM",
+    "en": "Ajman",
+    "ar": "عجمان",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "AE-AJ"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AJ",
+    "abbr": "AJM",
+    "en": "Ajman",
+    "ar": "عجمان",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "AJ"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AJ",
+    "abbr": "AJM",
+    "en": "Ajman",
+    "ar": "عجمان",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "‘Ajmān"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AJ",
+    "abbr": "AJM",
+    "en": "Ajman",
+    "ar": "عجمان",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Ujman"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AJ",
+    "abbr": "AJM",
+    "en": "Ajman",
+    "ar": "عجمان",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "عجمان"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AJ",
+    "abbr": "AJM",
+    "en": "Ajman",
+    "ar": "عجمان",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "إمارة عجمان"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-AJ",
+    "abbr": "AJM",
+    "en": "Ajman",
+    "ar": "عجمان",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Umm Al Quwain"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-UQ",
+    "abbr": "UAQ",
+    "en": "Umm Al Quwain",
+    "ar": "أم القيوين",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Umm al Quwain"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-UQ",
+    "abbr": "UAQ",
+    "en": "Umm Al Quwain",
+    "ar": "أم القيوين",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Umm Al-Quwain"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-UQ",
+    "abbr": "UAQ",
+    "en": "Umm Al Quwain",
+    "ar": "أم القيوين",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Umm al Qaiwain"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-UQ",
+    "abbr": "UAQ",
+    "en": "Umm Al Quwain",
+    "ar": "أم القيوين",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Umm al Qaywayn"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-UQ",
+    "abbr": "UAQ",
+    "en": "Umm Al Quwain",
+    "ar": "أم القيوين",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Umm Al Quwwain"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-UQ",
+    "abbr": "UAQ",
+    "en": "Umm Al Quwain",
+    "ar": "أم القيوين",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "UAQ"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-UQ",
+    "abbr": "UAQ",
+    "en": "Umm Al Quwain",
+    "ar": "أم القيوين",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "AE-UQ"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-UQ",
+    "abbr": "UAQ",
+    "en": "Umm Al Quwain",
+    "ar": "أم القيوين",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "UQ"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-UQ",
+    "abbr": "UAQ",
+    "en": "Umm Al Quwain",
+    "ar": "أم القيوين",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "أم القيوين"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-UQ",
+    "abbr": "UAQ",
+    "en": "Umm Al Quwain",
+    "ar": "أم القيوين",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "ام القيوين"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-UQ",
+    "abbr": "UAQ",
+    "en": "Umm Al Quwain",
+    "ar": "أم القيوين",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "أمّ القيوين"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-UQ",
+    "abbr": "UAQ",
+    "en": "Umm Al Quwain",
+    "ar": "أم القيوين",
+    "area_codes": [
+     "6"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Ras Al Khaimah"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-RK",
+    "abbr": "RAK",
+    "en": "Ras Al Khaimah",
+    "ar": "رأس الخيمة",
+    "area_codes": [
+     "7"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Ras al-Khaimah"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-RK",
+    "abbr": "RAK",
+    "en": "Ras Al Khaimah",
+    "ar": "رأس الخيمة",
+    "area_codes": [
+     "7"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Ras Al-Khaimah"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-RK",
+    "abbr": "RAK",
+    "en": "Ras Al Khaimah",
+    "ar": "رأس الخيمة",
+    "area_codes": [
+     "7"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "RAS AL KHAIMAH"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-RK",
+    "abbr": "RAK",
+    "en": "Ras Al Khaimah",
+    "ar": "رأس الخيمة",
+    "area_codes": [
+     "7"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Ras al Khaymah"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-RK",
+    "abbr": "RAK",
+    "en": "Ras Al Khaimah",
+    "ar": "رأس الخيمة",
+    "area_codes": [
+     "7"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Ra’s al Khaymah"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-RK",
+    "abbr": "RAK",
+    "en": "Ras Al Khaimah",
+    "ar": "رأس الخيمة",
+    "area_codes": [
+     "7"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "RAK"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-RK",
+    "abbr": "RAK",
+    "en": "Ras Al Khaimah",
+    "ar": "رأس الخيمة",
+    "area_codes": [
+     "7"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "AE-RK"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-RK",
+    "abbr": "RAK",
+    "en": "Ras Al Khaimah",
+    "ar": "رأس الخيمة",
+    "area_codes": [
+     "7"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "RK"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-RK",
+    "abbr": "RAK",
+    "en": "Ras Al Khaimah",
+    "ar": "رأس الخيمة",
+    "area_codes": [
+     "7"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "رأس الخيمة"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-RK",
+    "abbr": "RAK",
+    "en": "Ras Al Khaimah",
+    "ar": "رأس الخيمة",
+    "area_codes": [
+     "7"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "راس الخيمة"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-RK",
+    "abbr": "RAK",
+    "en": "Ras Al Khaimah",
+    "ar": "رأس الخيمة",
+    "area_codes": [
+     "7"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "راس الخيمه"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-RK",
+    "abbr": "RAK",
+    "en": "Ras Al Khaimah",
+    "ar": "رأس الخيمة",
+    "area_codes": [
+     "7"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Fujairah"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-FU",
+    "abbr": "FUJ",
+    "en": "Fujairah",
+    "ar": "الفجيرة",
+    "area_codes": [
+     "9"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Al Fujairah"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-FU",
+    "abbr": "FUJ",
+    "en": "Fujairah",
+    "ar": "الفجيرة",
+    "area_codes": [
+     "9"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Al Fujayrah"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-FU",
+    "abbr": "FUJ",
+    "en": "Fujairah",
+    "ar": "الفجيرة",
+    "area_codes": [
+     "9"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Fujeirah"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-FU",
+    "abbr": "FUJ",
+    "en": "Fujairah",
+    "ar": "الفجيرة",
+    "area_codes": [
+     "9"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "FUJ"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-FU",
+    "abbr": "FUJ",
+    "en": "Fujairah",
+    "ar": "الفجيرة",
+    "area_codes": [
+     "9"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "AE-FU"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-FU",
+    "abbr": "FUJ",
+    "en": "Fujairah",
+    "ar": "الفجيرة",
+    "area_codes": [
+     "9"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "FU"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-FU",
+    "abbr": "FUJ",
+    "en": "Fujairah",
+    "ar": "الفجيرة",
+    "area_codes": [
+     "9"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "الفجيرة"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-FU",
+    "abbr": "FUJ",
+    "en": "Fujairah",
+    "ar": "الفجيرة",
+    "area_codes": [
+     "9"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "الفجيره"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-FU",
+    "abbr": "FUJ",
+    "en": "Fujairah",
+    "ar": "الفجيرة",
+    "area_codes": [
+     "9"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "فجيرة"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-FU",
+    "abbr": "FUJ",
+    "en": "Fujairah",
+    "ar": "الفجيرة",
+    "area_codes": [
+     "9"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "إمارة الفجيرة"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE-FU",
+    "abbr": "FUJ",
+    "en": "Fujairah",
+    "ar": "الفجيرة",
+    "area_codes": [
+     "9"
+    ]
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Al Ain"
+   ],
+   "out": {
+    "valid": false,
+    "error": "unknown_emirate",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Khor Fakkan"
+   ],
+   "out": {
+    "valid": false,
+    "error": "unknown_emirate",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "UAE"
+   ],
+   "out": {
+    "valid": false,
+    "error": "unknown_emirate",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "AE"
+   ],
+   "out": {
+    "valid": false,
+    "error": "unknown_emirate",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Oman"
+   ],
+   "out": {
+    "valid": false,
+    "error": "unknown_emirate",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Dubai Marina"
+   ],
+   "out": {
+    "valid": false,
+    "error": "unknown_emirate",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "AE-XX"
+   ],
+   "out": {
+    "valid": false,
+    "error": "unknown_emirate",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Abu"
+   ],
+   "out": {
+    "valid": false,
+    "error": "unknown_emirate",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "العين"
+   ],
+   "out": {
+    "valid": false,
+    "error": "unknown_emirate",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "Sharjah, UAE"
+   ],
+   "out": {
+    "valid": false,
+    "error": "unknown_emirate",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    ""
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirate",
+   "args": [
+    "  "
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "is_emirate",
+   "args": [
+    "RAK"
+   ],
+   "out": true
+  },
+  {
+   "fn": "is_emirate",
+   "args": [
+    "Al Ain"
+   ],
+   "out": false
+  },
+  {
+   "fn": "emirate",
+   "args": [
+    "dxb"
+   ],
+   "out": {
+    "iso": "AE-DU",
+    "abbr": "DXB",
+    "en": "Dubai",
+    "ar": "دبي",
+    "area_codes": [
+     "4"
+    ]
+   }
+  },
+  {
+   "fn": "emirate",
+   "args": [
+    "أبوظبي"
+   ],
+   "out": {
+    "iso": "AE-AZ",
+    "abbr": "AUH",
+    "en": "Abu Dhabi",
+    "ar": "أبوظبي",
+    "area_codes": [
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "fn": "emirate",
+   "args": [
+    "Muscat"
+   ],
+   "out": null
+  },
+  {
+   "fn": "emirates",
+   "args": [],
+   "out": [
+    {
+     "iso": "AE-AZ",
+     "abbr": "AUH",
+     "en": "Abu Dhabi",
+     "ar": "أبوظبي",
+     "area_codes": [
+      "2",
+      "3"
+     ]
+    },
+    {
+     "iso": "AE-DU",
+     "abbr": "DXB",
+     "en": "Dubai",
+     "ar": "دبي",
+     "area_codes": [
+      "4"
+     ]
+    },
+    {
+     "iso": "AE-SH",
+     "abbr": "SHJ",
+     "en": "Sharjah",
+     "ar": "الشارقة",
+     "area_codes": [
+      "6"
+     ]
+    },
+    {
+     "iso": "AE-AJ",
+     "abbr": "AJM",
+     "en": "Ajman",
+     "ar": "عجمان",
+     "area_codes": [
+      "6"
+     ]
+    },
+    {
+     "iso": "AE-UQ",
+     "abbr": "UAQ",
+     "en": "Umm Al Quwain",
+     "ar": "أم القيوين",
+     "area_codes": [
+      "6"
+     ]
+    },
+    {
+     "iso": "AE-RK",
+     "abbr": "RAK",
+     "en": "Ras Al Khaimah",
+     "ar": "رأس الخيمة",
+     "area_codes": [
+      "7"
+     ]
+    },
+    {
+     "iso": "AE-FU",
+     "abbr": "FUJ",
+     "en": "Fujairah",
+     "ar": "الفجيرة",
+     "area_codes": [
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "fn": "validate_makani",
+   "args": [
+    "30032 95320"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "3003295320",
+    "formatted": "30032 95320",
+    "easting": "30032",
+    "northing": "95320"
+   }
+  },
+  {
+   "fn": "validate_makani",
+   "args": [
+    "3003295320"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "3003295320",
+    "formatted": "30032 95320",
+    "easting": "30032",
+    "northing": "95320"
+   }
+  },
+  {
+   "fn": "validate_makani",
+   "args": [
+    "30032-95320"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "3003295320",
+    "formatted": "30032 95320",
+    "easting": "30032",
+    "northing": "95320"
+   }
+  },
+  {
+   "fn": "validate_makani",
+   "args": [
+    "٣٠٠٣٢ ٩٥٣٢٠"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "3003295320",
+    "formatted": "30032 95320",
+    "easting": "30032",
+    "northing": "95320"
+   }
+  },
+  {
+   "fn": "validate_makani",
+   "args": [
+    " 30032  95320 "
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "3003295320",
+    "formatted": "30032 95320",
+    "easting": "30032",
+    "northing": "95320"
+   }
+  },
+  {
+   "fn": "validate_makani",
+   "args": [
+    "00000 00001"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "0000000001",
+    "formatted": "00000 00001",
+    "easting": "00000",
+    "northing": "00001"
+   }
+  },
+  {
+   "fn": "validate_makani",
+   "args": [
+    ""
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_makani",
+   "args": [
+    "30032 9532"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_makani",
+   "args": [
+    "30032 953201"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_length",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_makani",
+   "args": [
+    "30032 9532O"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_makani",
+   "args": [
+    "Makani 30032 95320"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_characters",
+    "value": null
+   }
+  },
+  {
+   "fn": "is_makani",
+   "args": [
+    "30032 95320"
+   ],
+   "out": true
+  },
+  {
+   "fn": "is_makani",
+   "args": [
+    "30032"
+   ],
+   "out": false
+  },
+  {
+   "fn": "format_makani",
+   "args": [
+    "3003295320"
+   ],
+   "out": "30032 95320"
+  },
+  {
+   "fn": "format_makani",
+   "args": [
+    "30032"
+   ],
+   "raises": true
+  },
+  {
+   "fn": "western_digits",
+   "args": [
+    "٠١٢٣٤٥٦٧٨٩"
+   ],
+   "out": "0123456789"
+  },
+  {
+   "fn": "western_digits",
+   "args": [
+    "۰۱۲۳۴۵۶۷۸۹"
+   ],
+   "out": "0123456789"
+  },
+  {
+   "fn": "western_digits",
+   "args": [
+    "０１２３"
+   ],
+   "out": "0123"
+  },
+  {
+   "fn": "western_digits",
+   "args": [
+    "ص.ب ١٢٣"
+   ],
+   "out": "ص.ب 123"
+  },
+  {
+   "fn": "luhn_valid",
+   "args": [
+    "79927398713"
+   ],
+   "out": true
+  },
+  {
+   "fn": "luhn_valid",
+   "args": [
+    "79927398710"
+   ],
+   "out": false
+  }
+ ]
+}
