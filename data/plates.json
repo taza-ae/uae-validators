@@ -1,0 +1,66 @@
+{
+ "_about": "Plate codes of private cars, by emirate. The code is the letter or number printed beside the main number (the federal traffic system calls it the plate colour). These lists are for RECOGNISING a code, never for rejecting one: authorities add codes without notice and no authority publishes its list. 'codes' are in both public lookups read on the as_of date (the RTA fines form, which covers all seven emirates, and the Salik toll operator's lookup), or for Dubai in RTA's own lookup, RTA being the issuing authority there; 'seen_once' are in only one lookup. 'code_shape' is the only rule a plate can fail on.",
+ "as_of": "2026-12-23",
+ "number": {
+  "min": 1,
+  "max": 99999
+ },
+ "emirates": {
+  "AE-DU": {
+   "code_shape": "letters",
+   "code_optional": true,
+   "codes": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", "AA", "BB", "CC", "DD", "EE", "FF", "GG", "HH", "II", "MM", "NN"],
+   "seen_once": ["CR"],
+   "source": "rta-fines-form",
+   "second_source": "salik-lookup"
+  },
+  "AE-AZ": {
+   "code_shape": "digits",
+   "code_optional": true,
+   "codes": ["1", "2", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "50"],
+   "seen_once": ["3"],
+   "source": "rta-fines-form",
+   "second_source": "salik-lookup"
+  },
+  "AE-SH": {
+   "code_shape": "digits",
+   "code_optional": true,
+   "codes": ["1", "2", "3", "4", "5"],
+   "seen_once": ["7"],
+   "source": "rta-fines-form",
+   "second_source": "salik-lookup"
+  },
+  "AE-AJ": {
+   "code_shape": "letters",
+   "code_optional": true,
+   "codes": ["A", "B", "C", "D", "E", "F", "H", "K"],
+   "seen_once": [],
+   "source": "rta-fines-form",
+   "second_source": "salik-lookup"
+  },
+  "AE-UQ": {
+   "code_shape": "letters",
+   "code_optional": true,
+   "codes": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "X", "Z"],
+   "seen_once": ["P"],
+   "source": "rta-fines-form",
+   "second_source": "salik-lookup"
+  },
+  "AE-RK": {
+   "code_shape": "letters",
+   "code_optional": true,
+   "codes": ["A", "B", "C", "D", "F", "G", "I", "K", "M", "N", "P", "S", "U", "V", "X", "Y", "Z"],
+   "seen_once": [],
+   "source": "rta-fines-form",
+   "second_source": "salik-lookup"
+  },
+  "AE-FU": {
+   "code_shape": "letters",
+   "code_optional": true,
+   "codes": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "R", "S", "T", "U", "V", "X", "Y", "Z"],
+   "seen_once": [],
+   "source": "rta-fines-form",
+   "second_source": "salik-lookup"
+  }
+ }
+}

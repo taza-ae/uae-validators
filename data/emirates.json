@@ -1,0 +1,135 @@
+{
+  "_about": "The seven emirates. Codes: ISO 3166-2:AE. Names: the UAE government portal u.ae, English and Arabic pages. 'abbr' is the three-letter short form in everyday use (Dubai's and Abu Dhabi's match their airport codes); it is a convention, not an official code. 'area_code' is the fixed-line trunk code of the TDRA National Numbering Plan; Abu Dhabi emirate has two (2 and 3 for Al Ain), and Sharjah, Ajman and Umm Al Quwain share 6.",
+  "country": {
+    "alpha2": "AE",
+    "alpha3": "ARE",
+    "numeric": "784",
+    "en": "United Arab Emirates",
+    "ar": "الإمارات العربية المتحدة",
+    "calling_code": "971"
+  },
+  "emirates": [
+    {
+      "iso": "AE-AZ",
+      "abbr": "AUH",
+      "en": "Abu Dhabi",
+      "ar": "أبوظبي",
+      "area_codes": [
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "az",
+        "ad",
+        "abudhabi",
+        "abu zaby",
+        "abu zabi",
+        "abū z̧aby",
+        "ابو ظبي",
+        "ابوظبي",
+        "ab",
+        "adh",
+        "abu zaby (abu dhabi)",
+        "أبو ظبي"
+      ]
+    },
+    {
+      "iso": "AE-DU",
+      "abbr": "DXB",
+      "en": "Dubai",
+      "ar": "دبي",
+      "area_codes": [
+        "4"
+      ],
+      "aliases": [
+        "du",
+        "dubayy",
+        "دبى",
+        "dubayy (dubai)"
+      ]
+    },
+    {
+      "iso": "AE-SH",
+      "abbr": "SHJ",
+      "en": "Sharjah",
+      "ar": "الشارقة",
+      "area_codes": [
+        "6"
+      ],
+      "aliases": [
+        "sh",
+        "shj",
+        "ash shariqah",
+        "al shariqah",
+        "sharijah",
+        "شارقة"
+      ]
+    },
+    {
+      "iso": "AE-AJ",
+      "abbr": "AJM",
+      "en": "Ajman",
+      "ar": "عجمان",
+      "area_codes": [
+        "6"
+      ],
+      "aliases": [
+        "aj",
+        "ujman",
+        "‘ajmān"
+      ]
+    },
+    {
+      "iso": "AE-UQ",
+      "abbr": "UAQ",
+      "en": "Umm Al Quwain",
+      "ar": "أم القيوين",
+      "area_codes": [
+        "6"
+      ],
+      "aliases": [
+        "uq",
+        "umm al qaiwain",
+        "umm al qaywayn",
+        "umm al quwwain",
+        "umm al-quwain",
+        "ام القيوين",
+        "أم القوين",
+        "um"
+      ]
+    },
+    {
+      "iso": "AE-RK",
+      "abbr": "RAK",
+      "en": "Ras Al Khaimah",
+      "ar": "رأس الخيمة",
+      "area_codes": [
+        "7"
+      ],
+      "aliases": [
+        "rk",
+        "ras al khaymah",
+        "ras al-khaimah",
+        "ra's al khaymah",
+        "راس الخيمة",
+        "ra"
+      ]
+    },
+    {
+      "iso": "AE-FU",
+      "abbr": "FUJ",
+      "en": "Fujairah",
+      "ar": "الفجيرة",
+      "area_codes": [
+        "9"
+      ],
+      "aliases": [
+        "fu",
+        "al fujairah",
+        "al fujayrah",
+        "fujeirah",
+        "فجيرة"
+      ]
+    }
+  ]
+}

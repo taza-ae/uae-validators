@@ -1,0 +1,32 @@
+{
+  "_about": "UAE telephone numbering. Ranges: TDRA (then TRA) National Numbering Plan, Annex 1, and the TRA communications to the ITU of 9 June 2009 and 11 June 2012. The plan gives the whole 05Z block to mobile services; 'mobile_prefixes' lists the codes in service. 'first_operator' is the operator a code was first given to: numbers move between operators (mobile number portability), so it never proves the present operator.",
+  "calling_code": "971",
+  "trunk_prefix": "0",
+  "international_prefix": "00",
+  "mobile_prefixes": [
+    {"prefix": "50", "first_operator": "e& (Etisalat)", "basis": "official", "source": "itu-2009"},
+    {"prefix": "52", "first_operator": "du", "basis": "official", "source": "itu-2012"},
+    {"prefix": "53", "first_operator": "Virgin Mobile (EITC)", "basis": "secondary", "source": "libphonenumber-carrier"},
+    {"prefix": "54", "first_operator": "e& (Etisalat)", "basis": "secondary", "source": "libphonenumber-carrier"},
+    {"prefix": "55", "first_operator": "du", "basis": "official", "source": "itu-2012"},
+    {"prefix": "56", "first_operator": "e& (Etisalat)", "basis": "official", "source": "itu-2009"},
+    {"prefix": "58", "first_operator": "du", "basis": "secondary", "source": "libphonenumber-carrier"}
+  ],
+  "landline_areas": [
+    {"code": "2", "en": "Abu Dhabi", "ar": "أبوظبي", "emirates": ["AE-AZ"]},
+    {"code": "3", "en": "Al Ain", "ar": "العين", "emirates": ["AE-AZ"]},
+    {"code": "4", "en": "Dubai", "ar": "دبي", "emirates": ["AE-DU"]},
+    {"code": "6", "en": "West Coast (Sharjah, Ajman and Umm Al Quwain)", "ar": "الساحل الغربي (الشارقة وعجمان وأم القيوين)", "emirates": ["AE-SH", "AE-AJ", "AE-UQ"]},
+    {"code": "7", "en": "Ras Al Khaimah", "ar": "رأس الخيمة", "emirates": ["AE-RK"]},
+    {"code": "9", "en": "East Coast (Fujairah)", "ar": "الساحل الشرقي (الفجيرة)", "emirates": ["AE-FU"]}
+  ],
+  "types": [
+    {"type": "mobile", "pattern": "5[0234568]\\d{7}", "length": [9, 9], "plan": "Level 0 C: 0 + 5 + Z + 7 digits"},
+    {"type": "landline", "pattern": "[234679][2-8]\\d{6}", "length": [8, 8], "plan": "Level 0 B: 0 + Y + ABCXXXX, A = 2 to 8"},
+    {"type": "toll_free", "pattern": "800\\d{2,9}", "length": [5, 12], "plan": "Level 8: 800 + 2 to 9 digits"},
+    {"type": "free_access", "pattern": "400\\d{6}", "length": [9, 9], "plan": "Level 4: 400Y + 5 digits"},
+    {"type": "fixed_cost", "pattern": "600[25]\\d{5}", "length": [9, 9], "plan": "Level 6: 600Y + 5 digits, Y = 2 or 5"},
+    {"type": "shared_cost", "pattern": "700[05]\\d{5}", "length": [9, 9], "plan": "Level 7: 700Y + 5 digits, Y = 0 or 5"},
+    {"type": "premium", "pattern": "900[02]\\d{5}", "length": [9, 9], "plan": "Level 9: 900Y + 5 digits, Y = 0 or 2"}
+  ]
+}
