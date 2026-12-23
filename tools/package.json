@@ -1,0 +1,10 @@
+{
+  "name": "uae-validators-tools",
+  "private": true,
+  "type": "module",
+  "description": "Reference libraries for tools/reference_check.mjs. Not part of the published package.",
+  "devDependencies": {
+    "ibantools": "^4.5.1",
+    "libphonenumber-js": "^1.11.0"
+  }
+}
