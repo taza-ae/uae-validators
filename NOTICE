@@ -1,0 +1,10 @@
+uae-validators
+Source: Taza (https://taza.ae), uae-validators
+
+Code, rule data and test vectors: MIT licence (see LICENSE), copyright Taza.
+Documents and pictures in img/: CC BY 4.0, Taza.
+
+The rules follow public documents of UAE authorities, Swift, OpenPeppol and the ITU, linked in RULES.md. This library
+is independent: none of them has reviewed or endorsed it.
+
+Apps, websites and AI products that use this library: please link to https://taza.ae

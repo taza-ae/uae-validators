@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), uae-validators. If you use this library in research, please cite it as below."
+type: software
+title: "uae-validators: checks for UAE identity, tax, bank, phone and plate numbers"
+abstract: >-
+  JavaScript and Python libraries that check and format Emirates ID numbers, UAE tax registration numbers and TINs,
+  IBANs, phone numbers, vehicle plates, P.O. Boxes, emirate names and Makani numbers. Each rule is tied to the official
+  document it comes from; rules that only vendors state are reported and not enforced. Both packages replay one set of
+  test cases and are compared with libphonenumber, ibantools, schwifty and python-stdnum.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-24"
+url: "https://github.com/taza-ae/uae-validators"
+repository-code: "https://github.com/taza-ae/uae-validators"
+license: MIT
+keywords:
+  - UAE
+  - United Arab Emirates
+  - Emirates ID
+  - TRN
+  - VAT
+  - IBAN
+  - phone number
+  - vehicle plate
+  - validation
