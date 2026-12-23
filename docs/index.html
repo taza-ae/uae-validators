@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check an Emirates ID, TRN, UAE IBAN, phone or plate number · uae-validators</title>
+<meta name="description" content="Check the format of an Emirates ID, a UAE tax registration number, an IBAN, a phone number, a vehicle plate, a P.O. Box or a Makani number, with the source of every rule. Runs in your browser.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://taza-ae.github.io/uae-validators/">
+<style>:root{
+  --bg:#f4f8f9;--card:#ffffff;--ink:#0f2a3d;--soft:#4d6878;--line:#cfdde3;--field:#ffffff;
+  --accent:#0b6e63;--accent-ink:#ffffff;--tint:#e3f4f0;--bad:#b3261e;--bad-tint:#fdecea;--warn:#8a5a00;--warn-tint:#fff4d9;
+  --code:#0f2a3d;--code-bg:#eef4f6;--focus:#0b57d0;--r:14px;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Arabic","Geeza Pro","Tahoma",sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+  --bg:#081a26;--card:#0f2a3d;--ink:#eaf4f6;--soft:#9db8c4;--line:#27475b;--field:#0b2231;
+  --accent:#7fd6c2;--accent-ink:#06231f;--tint:#12384a;--bad:#ffb4ab;--bad-tint:#41110e;--warn:#ffd27a;--warn-tint:#3a2c08;
+  --code:#d9ecef;--code-bg:#0b2231;--focus:#9ec5ff;
+}}
+:root[data-theme=dark]{
+  --bg:#081a26;--card:#0f2a3d;--ink:#eaf4f6;--soft:#9db8c4;--line:#27475b;--field:#0b2231;
+  --accent:#7fd6c2;--accent-ink:#06231f;--tint:#12384a;--bad:#ffb4ab;--bad-tint:#41110e;--warn:#ffd27a;--warn-tint:#3a2c08;
+  --code:#d9ecef;--code-bg:#0b2231;--focus:#9ec5ff;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--font)}
+a{color:var(--accent)}
+.wrap{max-width:1060px;margin:0 auto;padding:16px 16px 48px}
+header.top{display:flex;align-items:center;gap:10px;justify-content:space-between;padding:4px 0 14px}
+.brand{font-weight:800;font-size:20px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.brand span{color:var(--accent)}
+.tools{display:flex;gap:8px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
+.seg button{appearance:none;border:0;background:transparent;color:var(--soft);font:600 14px/1 var(--font);padding:10px 14px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.icon{appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink);width:40px;height:40px;border-radius:999px;cursor:pointer;font-size:17px;line-height:1}
+h1{font-size:clamp(26px,6.2vw,40px);line-height:1.12;letter-spacing:-.025em;margin:8px 0 8px}
+.lede{color:var(--soft);margin:0 0 18px;max-width:62ch}
+.grid{display:grid;gap:18px}
+@media (min-width:900px){.grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:start}.side{position:sticky;top:16px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.card h2{font-size:18px;margin:0 0 12px;letter-spacing:-.01em}
+.row{margin:0 0 16px}
+label,.label{display:block;font-weight:650;font-size:15px;margin:0 0 6px}
+.opt{font-weight:400;color:var(--soft);font-size:13px;margin-inline-start:6px}
+.hint{color:var(--soft);font-size:13.5px;margin:6px 0 0}
+input,select,textarea{width:100%;font:16px/1.3 var(--font);color:var(--ink);background:var(--field);border:1.5px solid var(--line);border-radius:10px;padding:12px;min-height:48px}
+textarea{min-height:84px;resize:vertical}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--soft) 50%),linear-gradient(135deg,var(--soft) 50%,transparent 50%);background-position:calc(100% - 20px) 21px,calc(100% - 14px) 21px;background-size:6px 6px;background-repeat:no-repeat;padding-inline-end:38px}
+[dir=rtl] select{background-position:14px 21px,20px 21px}
+/* codes stay in typing order even in Arabic digits, whose groups a browser would otherwise swap */
+input[dir=ltr]{text-align:left;unicode-bidi:bidi-override}
+[dir=rtl] input[dir=ltr]{text-align:right}
+:is(input,select,textarea,button,a,summary):focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+[aria-invalid=true]{border-color:var(--bad);background:var(--bad-tint)}
+.err{color:var(--bad);font-size:14px;font-weight:600;margin:6px 0 0;display:flex;gap:6px;align-items:flex-start}
+.err::before{content:"!";flex:none;width:18px;height:18px;border-radius:50%;background:var(--bad);color:var(--card);font-size:12px;line-height:18px;text-align:center;margin-top:1px}
+.two{display:grid;gap:0 14px}
+@media (min-width:560px){.two{grid-template-columns:1fr 1fr}}
+.note{background:var(--tint);border-radius:12px;padding:14px;margin:4px 0 16px}
+.note strong{display:block;margin-bottom:2px}
+.note p{margin:0;color:var(--ink);font-size:14.5px}
+.check{display:flex;gap:10px;align-items:flex-start;margin-top:10px;font-weight:500;font-size:14.5px}
+.check input{width:22px;height:22px;min-height:0;flex:none;margin:1px 0 0;accent-color:var(--accent)}
+.summary{border:1.5px solid var(--bad);background:var(--bad-tint);color:var(--ink);border-radius:12px;padding:12px 14px;margin:0 0 16px}
+.summary h3{margin:0 0 6px;font-size:15px;color:var(--bad)}
+.summary ul{margin:0;padding-inline-start:20px}
+.summary a{color:var(--ink)}
+.warnbox{border:1.5px solid var(--warn);background:var(--warn-tint);border-radius:12px;padding:10px 14px;margin:0 0 12px;font-size:14.5px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.btn{appearance:none;border:0;border-radius:12px;background:var(--accent);color:var(--accent-ink);font:700 16px/1 var(--font);padding:15px 20px;min-height:50px;cursor:pointer;flex:1 1 180px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line);flex:0 1 auto;font-weight:600}
+.empty{color:var(--soft);text-align:center;padding:26px 8px}
+.empty svg{display:block;margin:0 auto 10px;opacity:.75}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.tabs button{appearance:none;border:1.5px solid var(--line);background:transparent;color:var(--soft);border-radius:999px;font:600 14px/1 var(--font);padding:9px 13px;min-height:38px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+pre{margin:0;background:var(--code-bg);color:var(--code);border-radius:12px;padding:14px;font:13.5px/1.55 var(--mono);overflow:auto;white-space:pre-wrap;word-break:break-word;direction:ltr;text-align:left}
+.label-out{border:1.5px dashed var(--line);border-radius:12px;padding:16px;font-size:16px;line-height:1.7}
+.label-out + .label-out{margin-top:10px}
+.label-out div:first-child{font-weight:700}
+.sel{display:flex;gap:8px;align-items:center;margin:0 0 10px}
+.sel label{margin:0;white-space:nowrap}
+.sel select{min-height:42px;padding:8px 12px;background-position:calc(100% - 20px) 18px,calc(100% - 14px) 18px}
+[dir=rtl] .sel select{background-position:14px 18px,20px 18px}
+.meta{color:var(--soft);font-size:13.5px;margin:10px 0 0}
+.changes{margin:10px 0 0;padding:0;list-style:none;font-size:13.5px;color:var(--soft)}
+.changes li{padding:3px 0}
+.changes li::before{content:"✓ ";color:var(--accent);font-weight:700}
+footer{color:var(--soft);font-size:14px;margin-top:26px;display:grid;gap:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:no-preference){.card,input,select,textarea{transition:background-color .15s,border-color .15s}}
+
+.kinds{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.kinds button{appearance:none;border:1.5px solid var(--line);background:transparent;color:var(--soft);border-radius:999px;font:600 15px/1 var(--font);padding:12px 15px;min-height:44px;cursor:pointer}
+.kinds button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.verdict{display:flex;gap:12px;align-items:center;border-radius:12px;padding:14px 16px;margin:0 0 14px;background:var(--tint)}
+.verdict.bad{background:var(--bad-tint)}
+.verdict b{display:block;font-size:17px}.verdict span{font-size:14.5px;color:var(--soft)}
+.verdict i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:800 18px/34px var(--font);text-align:center}
+.verdict.bad i{background:var(--bad);color:var(--card)}
+dl{margin:0;display:grid;gap:0}
+dl div{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+dt{color:var(--soft);font-size:14.5px}dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.try{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;align-items:center;font-size:14px;color:var(--soft)}
+.try button{appearance:none;border:1.5px dashed var(--line);background:transparent;color:var(--ink);border-radius:10px;font:500 14px/1.2 var(--mono);padding:10px 12px;min-height:44px;cursor:pointer;text-align:start}
+.src{margin:14px 0 0;padding:14px;border-radius:12px;background:var(--code-bg);font-size:14.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="https://taza.ae/" aria-label="taza.ae">taza<span>.ae</span></a>
+    <div class="tools"><button type="button" class="icon" id="theme" aria-label="Switch between light and dark">◐</button></div>
+  </header>
+  <main>
+    <h1>Is this UAE number well formed?</h1>
+    <p class="lede">Pick a kind, type or paste a number. The check runs in your browser and nothing is sent anywhere. It tells you that a number has the right form, not that it exists.</p>
+    <div class="grid">
+      <section class="card" aria-label="Number">
+        <div class="kinds" id="kinds" role="group" aria-label="Kind of number"></div>
+        <form id="form" novalidate autocomplete="off">
+          <div id="fields"></div>
+          <div class="try" id="try"></div>
+        </form>
+      </section>
+      <section class="card side" aria-labelledby="r">
+        <h2 id="r">Result</h2>
+        <div id="out" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div>Source: Taza (https://taza.ae), uae-validators. Code MIT, texts CC BY 4.0. Every example number is made up or printed in an official document.</div>
+    <div><a href="https://github.com/taza-ae/uae-validators">github.com/taza-ae/uae-validators</a> · npm <code>uae-validators</code> · PyPI <code>uae-validators</code></div>
+  </footer>
+</div>
+<script type="module">
+import * as v from "./lib/index.js";
+const RULES = "https://github.com/taza-ae/uae-validators/blob/main/RULES.md";
+const yes = (b) => (b ? "yes" : "no");
+const text = (label, placeholder) => [{ id: "a", label, placeholder }];
+const KINDS = {
+  eid: { name: "Emirates ID", fields: text("Emirates ID number", "784-1990-1234567-6"), run: (f) => v.validateEmiratesId(f.a), tries: [[v.formatEmiratesId(v.sampleEmiratesId(1990, 1234567))], ["784-1945-1234567-0"], ["784-1990-123456"]],
+    rows: (r) => [["Written as", r.formatted], ["Passes Luhn", yes(r.luhn)]], rule: "15 digits, starting with 784. The issuing authority has not published how the last digit is computed, so a failed Luhn check is shown and not treated as an error. Do not type a real person's number into websites you do not trust.", anchor: "#emirates-id" },
+  trn: { name: "TRN", fields: text("Tax registration number", "100012345300003"), run: (f) => v.validateTrn(f.a), tries: [["100012345300003"], ["TRN: 1000 1234 5300 003"], ["200012345300003"]],
+    rows: (r) => [["Store as", r.value], ["TIN (first ten digits)", r.tin], ["VAT number (ends in 03)", yes(r.vat)], ["Check digit fits", yes(r.luhn)]], rule: "15 digits, first digit 1; a VAT number ends in 03. The tenth digit is a Luhn check digit. Whether the number is registered is for the Federal Tax Authority's own page to say.", anchor: "#tax-registration-number-trn-and-tin" },
+  iban: { name: "IBAN", fields: text("UAE IBAN", "AE07 0331 2345 6789 0123 456"), run: (f) => v.validateIban(f.a), tries: [["AE07 0331 2345 6789 0123 456"], ["AE08 0331 2345 6789 0123 456"]],
+    rows: (r) => [["Written as", r.formatted], ["Bank code", r.bankCode], ["Account", r.account]], rule: "AE, two check digits, a three-digit bank code and a 16-digit account: 23 characters.", anchor: "#iban" },
+  phone: { name: "Phone", type: "tel", fields: text("Phone number", "050 123 4567"), run: (f) => v.validatePhone(f.a), tries: [["050 123 4567"], ["٠٥٣ ١٢٣ ٤٥٦٧"], ["+971 4 234 5678"], ["051 123 4567"]],
+    rows: (r) => [["Store as", r.value], ["Type", r.type.replace("_", " ")], ["International", r.international], ["National", r.national], ...(r.area ? [["Area", r.area]] : []), ...(r.firstOperator ? [["Prefix first given to", r.firstOperator]] : [])], rule: "Mobiles are 05X and seven digits; landlines a one-digit area code and seven digits. People keep their number when they change operator.", anchor: "#phone-numbers" },
+  plate: { name: "Plate", fields: [{ id: "e", label: "Emirate", select: true }, { id: "a", label: "Code", placeholder: "A" }, { id: "n", label: "Number", placeholder: "12345" }], run: (f) => v.validatePlate(f.e, f.a, f.n), tries: [["A", "AE-DU", "12345"], ["5", "AE-AZ", "777"], ["A", "AE-SH", "12345"]],
+    rows: (r) => [["Written as", r.value], ["Code seen in public lists", r.knownCode === null ? "plate without a code" : yes(r.knownCode)], ["Lists read on", r.asOf]], rule: "Abu Dhabi and Sharjah use number codes, the other five emirates use letters. New codes appear without notice, so an unknown one still passes.", anchor: "#vehicle-plates" },
+  box: { name: "P.O. Box", fields: text("P.O. Box", "P.O. Box 1234"), run: (f) => v.validatePoBox(f.a), tries: [["P.O. Box 1234"], ["ص.ب ١٢٣٤"], ["12A"]],
+    rows: (r) => [["Store as", r.value], ["English", r.formatted], ["Arabic", r.formattedAr]], rule: "One to six digits. No authority publishes an exact format.", anchor: "#po-box" },
+  makani: { name: "Makani", fields: text("Makani number", "12345 67890"), run: (f) => v.validateMakani(f.a), tries: [["1234567890"], ["12345"]],
+    rows: (r) => [["Written as", r.formatted]], rule: "Ten digits on the blue plate at a building entrance in Dubai.", anchor: "#makani" },
+};
+const ERR = { empty: "Nothing to check yet", invalid_characters: "It has characters that do not belong in this number", invalid_length: "It has too few or too many characters", placeholder: "This is a filler used when there is no card, not a card number", invalid_country_code: "It does not start with 784", invalid_checksum: "The check digits do not fit: one of the digits is mistyped", invalid_prefix: "It does not start with a digit or range that is in use", not_uae: "This is not a UAE number", unknown_emirate: "Choose an emirate", invalid_code: "This emirate does not use codes of this kind", invalid_number: "The number is outside the range in use", unknown_code: "The code is not in the list", not_vat: "It does not end in 03" };
+const $ = (id) => document.getElementById(id);
+const el = (tag, attrs = {}, ...kids) => { const n = document.createElement(tag); for (const [k, x] of Object.entries(attrs)) if (x !== undefined && x !== false) n.setAttribute(k, x === true ? "" : x); n.append(...kids); return n; };
+let kind = "eid";
+const values = () => Object.fromEntries([...$("fields").querySelectorAll("[name]")].map((i) => [i.name, i.value]));
+
+function check() {
+  const k = KINDS[kind], out = $("out"), f = values();
+  out.textContent = "";
+  const main = $("fields").querySelector("[name=a]"), last = $("fields").querySelector("[name=n]") ?? main;
+  for (const i of [main, last]) i.removeAttribute("aria-invalid");
+  if (!last.value.trim()) { out.append(el("div", { class: "empty" }, "Type a number or tap an example. The cleaned form and what the number is made of appear here.")); }
+  else {
+    const r = k.run(f);
+    if (!r.valid) (r.error === "invalid_number" ? last : main).setAttribute("aria-invalid", "true");
+    out.append(el("div", { class: r.valid ? "verdict" : "verdict bad" }, el("i", { "aria-hidden": "true" }, r.valid ? "✓" : "!"),
+      el("div", {}, el("b", {}, r.valid ? "Well formed" : "Not well formed"), el("span", {}, r.valid ? "The form is right. This does not prove that the number exists." : ERR[r.error] ?? r.error))));
+    if (r.valid) out.append(el("dl", {}, ...k.rows(r).map(([a, b]) => el("div", {}, el("dt", {}, a), el("dd", { dir: "auto" }, b)))));
+    else out.append(el("p", { class: "meta" }, "Error code: ", el("code", {}, r.error)));
+  }
+  out.append(el("p", { class: "src" }, k.rule + " ", el("a", { href: RULES + k.anchor }, "Where the rule comes from")));
+}
+function show(name) {
+  kind = name;
+  const k = KINDS[name];
+  $("kinds").replaceChildren(...Object.entries(KINDS).map(([id, x]) => { const b = el("button", { type: "button", "aria-pressed": String(id === name) }, x.name); b.onclick = () => { show(id); $("kinds").querySelector("[aria-pressed=true]").focus(); }; return b; }));
+  $("fields").replaceChildren(...k.fields.map((f) => {
+    const id = "f-" + f.id; let input;
+    if (f.select) { input = el("select", { id, name: f.id }); for (const e of v.emirates()) input.append(el("option", { value: e.iso }, e.en)); input.value = "AE-DU"; }
+    else input = el("input", { id, name: f.id, type: k.type ?? "text", dir: name === "box" ? "auto" : "ltr", placeholder: f.placeholder, autocomplete: "off", spellcheck: "false" });
+    return el("div", { class: "row" }, el("label", { for: id }, f.label), input);
+  }));
+  $("try").replaceChildren("Try", ...k.tries.map((t) => { const b = el("button", { type: "button" }, name === "plate" ? `${v.emirate(t[1]).en} ${t[0]} ${t[2]}` : t[0]); b.onclick = () => { $("f-a").value = t[0]; if (t[1]) { $("f-e").value = t[1]; $("f-n").value = t[2]; } check(); }; return b; }));
+  check();
+}
+$("form").addEventListener("input", check);
+$("form").addEventListener("submit", (e) => { e.preventDefault(); check(); });
+$("theme").addEventListener("click", () => { const r = document.documentElement; const dark = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches; r.dataset.theme = dark ? "light" : "dark"; });
+const q = new URLSearchParams(location.search);
+if (["dark", "light"].includes(q.get("theme"))) document.documentElement.dataset.theme = q.get("theme");
+show(KINDS[q.get("kind")] ? q.get("kind") : "eid");
+if (q.get("try")) $("try").querySelectorAll("button")[Number(q.get("try")) - 1]?.click();
+</script>
+<noscript><p style="padding:16px">This page needs JavaScript. The rules are in the repository as plain text.</p></noscript>
+</body>
+</html>

@@ -77,6 +77,11 @@ def render_py(t):
 def main():
     t = tables()
     want = {JS_OUT: render_js(t), PY_OUT: render_py(t)}
+    # the demo page (docs/, served by GitHub Pages) runs a copy of the JavaScript package
+    for src in sorted((ROOT / "js" / "src").glob("*.js")):
+        if src.name != "data.js":
+            want[ROOT / "docs" / "lib" / src.name] = src.read_text(encoding="utf-8")
+    want[ROOT / "docs" / "lib" / "data.js"] = want[JS_OUT]
     if "--check" in sys.argv:
         stale = [str(p.relative_to(ROOT)) for p, text in want.items() if not p.exists() or p.read_text(encoding="utf-8") != text]
         if stale:
@@ -85,8 +90,9 @@ def main():
         print("data modules are current")
         return 0
     for p, text in want.items():
+        p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(text, encoding="utf-8")
-        print("wrote", p.relative_to(ROOT))
+    print("wrote", len(want), "files")
     return 0
 
 
