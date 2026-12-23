@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uae-validators"
+version = "1.0.0"
+description = "Validate and format UAE identifiers: Emirates ID, TRN, IBAN, mobile and landline numbers, vehicle plate codes, P.O. boxes, emirate codes and Makani numbers. Every rule cites its official source. No dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Taza", email = "info@taza.ae"}]
+keywords = ["uae", "emirates", "dubai", "abu dhabi", "validator", "emirates id", "trn", "vat", "iban", "phone", "plate", "po box", "makani", "arabic"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Natural Language :: Arabic",
+    "Natural Language :: English",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Office/Business :: Financial",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/taza-ae/uae-validators"
+Source = "https://github.com/taza-ae/uae-validators/tree/main/python"
+Issues = "https://github.com/taza-ae/uae-validators/issues"
+Rules = "https://github.com/taza-ae/uae-validators/blob/main/RULES.md"
+"Dubai home price map" = "https://taza.ae/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+uae_validators = ["py.typed"]
