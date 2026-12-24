@@ -56,7 +56,7 @@ Node 18 or newer; Python 3.9 or newer.
 | Emirates ID | `validateEmiratesId` `isEmiratesId` `formatEmiratesId` | not 15 digits, not 784, the filler numbers hospitals use (000…, 111…, 999…) | `luhn` |
 | TRN | `validateTrn` `isTrn` `formatTrn` | not 15 digits, first digit not 1 | `vat` (ends in 03), `tin`, `luhn` |
 | TIN | `validateTin` `isTin` | not 10 digits, first digit not 1 | `luhn` |
-| IBAN | `validateIban` `isIban` `formatIban` `buildIban` | not AE, not 23 characters, wrong check digits | `bankCode`, `account` |
+| IBAN | `validateIban` `isIban` `formatIban` `buildIban` | not AE, not 23 characters, wrong check digits, or 00, 01 and 99, which are never issued | `bankCode`, `account` |
 | Phone | `validatePhone` `validateMobile` `validateLandline` `formatPhone` | not in the national plan | `type`, `area`, `firstOperator` |
 | Vehicle plate | `validatePlate` `formatPlate` `plateCodes` | letters where the emirate uses numbers (or the reverse), number not 1 to 99999 | `knownCode` |
 | P.O. Box | `validatePoBox` `formatPoBox` | not 1 to 6 digits | |
@@ -66,7 +66,7 @@ Node 18 or newer; Python 3.9 or newer.
 Python has the same functions in `snake_case`.
 
 Every `validate…` returns `{ valid, error, value, … }`: `value` is the form to store, `error` is a stable code such as
-`invalid_length`. Text is cleaned first: spaces, dashes and labels ("TRN:", "P.O. Box") go, and Arabic and Persian
+`invalid_length`. Text is cleaned first: spaces, dashes and labels ("TRN:", "Emirates ID:", "Makani", "P.O. Box") go, and Arabic and Persian
 digits are read as digits.
 
 ### Stricter, when you need it
@@ -95,11 +95,12 @@ validation gateway or UAE PASS. An Emirates ID is personal data: this library ru
 
 ## How it was checked
 
-- **551 shared test cases** in [`tests/vectors.json`](tests/vectors.json); both packages replay all of them.
+- **567 shared test cases** in [`tests/vectors.json`](tests/vectors.json); both packages replay all of them.
 - **Same answers:** 11,000 random inputs per run go through both packages; any difference fails the run.
 - **Against established libraries:** 21,000 phone numbers agree with Google's libphonenumber (its Python port and
-  `libphonenumber-js`), IBANs agree with `ibantools` (18,000) and `schwifty` (21,000), check digits with
-  `python-stdnum` (6,000). No disagreements.
+  `libphonenumber-js`), IBANs agree with `ibantools` (24,000) and `schwifty` (27,000), Luhn digits
+  with `python-stdnum` (6,000). No disagreements. The IBANs include 3,000 with the check digits 00, 01 and 99: the
+  remainder fits, the formula never gives them, and `ibantools`, `schwifty` and this one refuse them. Version 1.0.0 let them pass.
 - **TRN rule on real numbers:** 41 of 41 numbers published by organisations on their own pages pass. The list is not
   in the repository; [`RULES.md`](RULES.md) describes how it was made.
 
@@ -123,7 +124,8 @@ that fails it, so a hard Luhn check locks some people out.
 **How do I validate a UAE VAT number?** 15 digits, first digit 1, last two 03; the tenth digit is a Luhn check digit
 over the first ten. `validateTrn(text, { vatOnly: true, checkDigit: "require" })` does all of it.
 
-**How long is a UAE IBAN?** 23 characters: `AE`, two check digits, a three-digit bank code, a 16-digit account.
+**How long is a UAE IBAN?** 23 characters: `AE`, two check digits from 02 to 98, a three-digit bank code, a
+16-digit account.
 
 **Which bank is it?** `bankCode` gives the three digits. We found no official public list of the codes, so the library
 does not name banks.

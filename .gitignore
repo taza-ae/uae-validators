@@ -7,3 +7,4 @@ build/
 .venv/
 *.tgz
 tools/package-lock.json
+dist/
