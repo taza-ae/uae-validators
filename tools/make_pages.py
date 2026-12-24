@@ -41,10 +41,12 @@ validate_plate("Dubai", "A", 12345)["value"]                # 'Dubai A 12345'
 }
 PYTHON_CALLS = [  # the short pieces of code inside the text, as Python writes them
     ("```js\n", "```python\n"),
-    ('validateEmiratesId(text, { checkDigit: "require" });  //', 'validate_emirates_id(text, check_digit="require")   #'),
-    ('validateTrn(text, { checkDigit: "require" });         //', 'validate_trn(text, check_digit="require")           #'),
-    ("validateTrn(text, { vatOnly: true });                 //", "validate_trn(text, vat_only=True)                   #"),
-    ('validatePlate("Dubai", "ZZ", 5, { strict: true });    //', 'validate_plate("Dubai", "ZZ", 5, strict=True)       #'),
+    ('import { validateEmiratesId, validateTrn, validatePlate } from "uae-validators";', 'from uae_validators import validate_emirates_id, validate_trn, validate_plate'),
+    ('import { sampleEmiratesId, sampleTrn } from "uae-validators";', 'from uae_validators import sample_emirates_id, sample_trn'),
+    ('validateEmiratesId("784-1990-1234567-1", { checkDigit: "require" }).valid;  // false', 'validate_emirates_id("784-1990-1234567-1", check_digit="require")["valid"]  # False'),
+    ('validateTrn("100012345400003", { checkDigit: "require" }).valid;            // false', 'validate_trn("100012345400003", check_digit="require")["valid"]             # False'),
+    ('validateTrn("100012345300001", { vatOnly: true }).valid;                    // false', 'validate_trn("100012345300001", vat_only=True)["valid"]                     # False'),
+    ('validatePlate("Dubai", "ZZ", 5, { strict: true }).valid;                    // false', 'validate_plate("Dubai", "ZZ", 5, strict=True)["valid"]                      # False'),
     ("sampleEmiratesId(1990, 1234567);  //", "sample_emirates_id(1990, 1234567)  #"),
     ('sampleTrn(12345);                 // "100012345300003"', "sample_trn(12345)                  # '100012345300003'"),
     ('`validateTrn(text, { vatOnly: true, checkDigit: "require" })`', '`validate_trn(text, vat_only=True, check_digit="require")`'),

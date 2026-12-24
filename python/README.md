@@ -59,15 +59,19 @@ digits are read as digits.
 ### Stricter, when you need it
 
 ```python
-validate_emirates_id(text, check_digit="require")   # reject when Luhn fails: will reject some real cards
-validate_trn(text, check_digit="require")           # reject a mistyped TRN: safe for the numbers we tested
-validate_trn(text, vat_only=True)                   # only numbers that end in 03
-validate_plate("Dubai", "ZZ", 5, strict=True)       # reject a code that is not in the list
+from uae_validators import validate_emirates_id, validate_trn, validate_plate
+
+validate_emirates_id("784-1990-1234567-1", check_digit="require")["valid"]  # False: Luhn fails; this will reject some real cards
+validate_trn("100012345400003", check_digit="require")["valid"]             # False: a mistyped TRN; safe for the numbers we tested
+validate_trn("100012345300001", vat_only=True)["valid"]                     # False: a VAT number ends in 03
+validate_plate("Dubai", "ZZ", 5, strict=True)["valid"]                      # False: the code is not in the list
 ```
 
 ### Test data
 
 ```python
+from uae_validators import sample_emirates_id, sample_trn
+
 sample_emirates_id(1990, 1234567)  # a made-up number that passes Luhn
 sample_trn(12345)                  # '100012345300003'
 ```

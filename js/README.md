@@ -59,15 +59,19 @@ digits are read as digits.
 ### Stricter, when you need it
 
 ```js
-validateEmiratesId(text, { checkDigit: "require" });  // reject when Luhn fails: will reject some real cards
-validateTrn(text, { checkDigit: "require" });         // reject a mistyped TRN: safe for the numbers we tested
-validateTrn(text, { vatOnly: true });                 // only numbers that end in 03
-validatePlate("Dubai", "ZZ", 5, { strict: true });    // reject a code that is not in the list
+import { validateEmiratesId, validateTrn, validatePlate } from "uae-validators";
+
+validateEmiratesId("784-1990-1234567-1", { checkDigit: "require" }).valid;  // false: Luhn fails; this will reject some real cards
+validateTrn("100012345400003", { checkDigit: "require" }).valid;            // false: a mistyped TRN; safe for the numbers we tested
+validateTrn("100012345300001", { vatOnly: true }).valid;                    // false: a VAT number ends in 03
+validatePlate("Dubai", "ZZ", 5, { strict: true }).valid;                    // false: the code is not in the list
 ```
 
 ### Test data
 
 ```js
+import { sampleEmiratesId, sampleTrn } from "uae-validators";
+
 sampleEmiratesId(1990, 1234567);  // a made-up number that passes Luhn
 sampleTrn(12345);                 // "100012345300003"
 ```
