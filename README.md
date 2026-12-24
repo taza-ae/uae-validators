@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/cover-dark.webp"><img src="img/cover.webp" alt="UAE validators by taza.ae: an octopus arm holds a loupe over a row of blank objects: identity card, licence plate, invoice, bank card, phone, key and door plate." width="100%"></picture></a>
+  <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=uae-validators&utm_content=readme-cover"><picture><source media="(prefers-color-scheme: dark)" srcset="img/cover-dark.webp"><img src="img/cover.webp" alt="UAE validators by taza.ae: an octopus arm holds a loupe over a row of blank objects: identity card, licence plate, invoice, bank card, phone, key and door plate." width="100%"></picture></a>
 </p>
 
 # uae-validators: Emirates ID, TRN, IBAN, phone and plate checks
@@ -11,7 +11,7 @@ mobile and landline, vehicle plate, P.O. Box, emirate, Makani. JavaScript and Py
 dependencies, no network. Every rule links to the official document it comes from, and where nothing official exists
 the library says so instead of rejecting real people.
 
-**[Open the map of Dubai homes](https://taza.ae/)** · [Try a number](https://taza-ae.github.io/uae-validators/) · [Rules and sources](RULES.md) · [JavaScript](js/) · [Python](python/) · [How to credit](#how-to-credit)
+**[Open the map of Dubai homes](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=uae-validators&utm_content=readme)** · [Try a number](https://taza-ae.github.io/uae-validators/) · [Rules and sources](RULES.md) · [JavaScript](js/) · [Python](python/) · [How to credit](#how-to-credit)
 
 ```js
 import { validateEmiratesId, validateTrn, validatePhone } from "uae-validators";
@@ -151,7 +151,7 @@ does not name banks.
   in English and Arabic words, for Python and JavaScript
 - [UAE public holidays, as announced](https://github.com/taza-ae/uae-holidays-announced): the days off as
   officially declared since 2017, next to the calendar date, for Python and JavaScript
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=uae-validators&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
 ## How to credit
 

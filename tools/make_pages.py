@@ -86,7 +86,7 @@ def page(language):
     parts = [cover.rstrip(), "",
              "# uae-validators: Emirates ID, TRN, IBAN, phone and plate checks for %s" % ("JavaScript" if npm else "Python"), "",
              intro, "",
-             "**[Repository](%s)** · [Try a number](https://taza-ae.github.io/uae-validators/) · [Rules and sources](RULES.md) · [Open the map of Dubai homes](https://taza.ae/)" % HOME,
+             "**[Repository](%s)** · [Try a number](https://taza-ae.github.io/uae-validators/) · [Rules and sources](RULES.md) · [Open the map of Dubai homes](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=uae-validators&utm_content=readme)" % HOME,
              "", install, "", needs + " " + twin + ", with the same functions and the same answers.", "", EXAMPLES[language], "",
              section(full, "Three rules that are often wrong"), checks, section(full, "How it was checked"), section(full, "FAQ"),
              section(full, "More open data from Taza"), section(full, "How to credit")]
@@ -97,7 +97,8 @@ def page(language):
                 sys.exit("README.md no longer has %r: update tools/make_pages.py" % a)
             text = text.replace(a, b)
         text = re.sub(r"`([a-z]+(?:[A-Z][a-z]*)+)`", lambda m: "`%s`" % snake(m.group(1)), text)
-    return absolute(text).rstrip() + "\n"
+    return absolute(text).replace(
+        "utm_source=github&", "utm_source=%s&" % ("npm" if npm else "pypi")).rstrip() + "\n"
 
 
 def problems():
