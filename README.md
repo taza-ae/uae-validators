@@ -131,11 +131,17 @@ does not name banks.
 **Why was my plate code not recognised?** Authorities add codes without notice. An unknown code still passes, with
 `knownCode: false`; the list says which day it was read.
 
-## Related work by Taza
+## More open data from Taza
 
-- [uae-address-kit](https://github.com/taza-ae/uae-address-kit): UAE addresses for checkout and sign-up forms.
-- [makani](https://github.com/taza-ae/makani): Dubai Makani numbers to coordinates and back, offline.
-- [taza.ae](https://taza.ae/): a free map of Dubai homes with sale prices and rents.
+- [UAE address kit](https://github.com/taza-ae/uae-address-kit): UAE addresses for checkout and sign-up forms, in
+  English and Arabic, for JavaScript and Python
+- [makani](https://github.com/taza-ae/makani): Dubai Makani numbers to coordinates and back, offline, for
+  JavaScript and Python
+- [Dubai rent cheques](https://github.com/taza-ae/dubai-rent-cheques): payment dates and amounts, with each amount
+  in English and Arabic words, for Python and JavaScript
+- [UAE public holidays, as announced](https://github.com/taza-ae/uae-holidays-announced): the days off as
+  officially declared since 2017, next to the calendar date, for Python and JavaScript
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 ## How to credit
 
