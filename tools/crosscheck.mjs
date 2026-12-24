@@ -49,15 +49,15 @@ const EMIRATE_NAMES = ["Dubai", "Abu Dhabi", "Sharjah", "Ajman", "Umm Al Quwain"
   "\u062f\u0628\u064a", "\u0627\u0644\u0634\u0627\u0631\u0642\u0629", "\u0623\u0628\u0648\u0638\u0628\u064a", "Oman", "RAK", "uaq"];
 
 const makers = {
-  validate_emirates_id: () => [lib.sampleEmiratesId(1900 + int(127), int(1e7))],
+  validate_emirates_id: () => [pick(["", "", "ID ", "Emirates ID: "]) + lib.sampleEmiratesId(1900 + int(127), int(1e7))],
   validate_trn: () => [rand() < 0.5 ? lib.sampleTrn(int(1e8)) : pick(["100", "100", "104", "200"]) + digits(12)],
   validate_tin: () => [rand() < 0.5 ? lib.sampleTrn(int(1e8)).slice(0, 10) : pick(["1", "1", "2"]) + digits(9)],
-  validate_iban: () => [lib.buildIban(digits(3), digits(16))],
+  validate_iban: () => [rand() < 0.8 ? lib.buildIban(digits(3), digits(16)) : `AE${pick(["00", "01", "02", "97", "98", "99"])}033${"0".repeat(13)}${pick(["022", "040", "058"])}`],
   validate_phone: () => [pick(["+971", "00971", "0", "", "971"]) + pick(["50", "52", "53", "54", "55", "56", "58", "51", "2", "3", "4", "6", "7", "9", "800", "600", "700", "900", "400"]) + digits(3 + int(8))],
   validate_mobile: () => [`0${pick(["50", "52", "53", "54", "55", "56", "58", "4"])}${digits(7)}`],
   validate_landline: () => [`0${pick(["2", "3", "4", "6", "7", "9", "50"])}${digits(7)}`],
   validate_po_box: () => [pick(["", "P.O. Box ", "PO Box: ", "\u0635.\u0628 ", "Box "]) + digits(1 + int(7))],
-  validate_makani: () => [`${digits(5)} ${digits(4 + int(3))}`],
+  validate_makani: () => [`${pick(["", "", "Makani ", "\u0645\u0643\u0627\u0646\u064a "])}${digits(5)} ${digits(4 + int(3))}`],
   validate_emirate: () => [pick(EMIRATE_NAMES)],
   validate_plate: () => [pick(EMIRATE_NAMES), pick(["A", "AA", "Z", "5", "17", "50", "", "QQ", "AD 4", "x"]), digits(1 + int(6))],
 };

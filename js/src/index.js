@@ -20,4 +20,4 @@ export { validateEmirate, isEmirate, emirate, emirates, emirateKey, COUNTRY } fr
 export { validateMakani, isMakani, formatMakani } from "./makani.js";
 export { westernDigits, luhnValid } from "./util.js";
 
-export const VERSION = "1.0.0";
+export const VERSION = "1.0.1";

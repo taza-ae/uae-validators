@@ -514,6 +514,65 @@
     "ID 784199012345676"
    ],
    "out": {
+    "valid": true,
+    "error": null,
+    "value": "784199012345676",
+    "formatted": "784-1990-1234567-6",
+    "year_block": "1990",
+    "serial": "1234567",
+    "check_digit": "6",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "Emirates ID: 784-1990-1234567-6"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784199012345676",
+    "formatted": "784-1990-1234567-6",
+    "year_block": "1990",
+    "serial": "1234567",
+    "check_digit": "6",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "EMIRATES ID NO. 784-1990-1234567-6"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "784199012345676",
+    "formatted": "784-1990-1234567-6",
+    "year_block": "1990",
+    "serial": "1234567",
+    "check_digit": "6",
+    "luhn": true
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "Emirates ID"
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_emirates_id",
+   "args": [
+    "Passport 784199012345676"
+   ],
+   "out": {
     "valid": false,
     "error": "invalid_characters",
     "value": null
@@ -1750,6 +1809,95 @@
     "error": "not_uae",
     "value": null
    }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE990330000000000000022"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_checksum",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE020330000000000000022"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE020330000000000000022",
+    "formatted": "AE02 0330 0000 0000 0000 022",
+    "bank_code": "033",
+    "account": "0000000000000022"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE010330000000000000040"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_checksum",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE980330000000000000040"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE980330000000000000040",
+    "formatted": "AE98 0330 0000 0000 0000 040",
+    "bank_code": "033",
+    "account": "0000000000000040"
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE000330000000000000058"
+   ],
+   "out": {
+    "valid": false,
+    "error": "invalid_checksum",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_iban",
+   "args": [
+    "AE970330000000000000058"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "AE970330000000000000058",
+    "formatted": "AE97 0330 0000 0000 0000 058",
+    "bank_code": "033",
+    "account": "0000000000000058"
+   }
+  },
+  {
+   "fn": "is_iban",
+   "args": [
+    "AE99 0330 0000 0000 0000 022"
+   ],
+   "out": false
+  },
+  {
+   "fn": "format_iban",
+   "args": [
+    "AE990330000000000000022"
+   ],
+   "raises": true
   },
   {
    "fn": "is_iban",
@@ -7528,6 +7676,59 @@
    "fn": "validate_makani",
    "args": [
     "Makani 30032 95320"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "3003295320",
+    "formatted": "30032 95320",
+    "easting": "30032",
+    "northing": "95320"
+   }
+  },
+  {
+   "fn": "validate_makani",
+   "args": [
+    "Makani No: 30032 95320"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "3003295320",
+    "formatted": "30032 95320",
+    "easting": "30032",
+    "northing": "95320"
+   }
+  },
+  {
+   "fn": "validate_makani",
+   "args": [
+    "مكاني ٣٠٠٣٢ ٩٥٣٢٠"
+   ],
+   "out": {
+    "valid": true,
+    "error": null,
+    "value": "3003295320",
+    "formatted": "30032 95320",
+    "easting": "30032",
+    "northing": "95320"
+   }
+  },
+  {
+   "fn": "validate_makani",
+   "args": [
+    "Makani"
+   ],
+   "out": {
+    "valid": false,
+    "error": "empty",
+    "value": null
+   }
+  },
+  {
+   "fn": "validate_makani",
+   "args": [
+    "Building 30032 95320"
    ],
    "out": {
     "valid": false,

@@ -124,6 +124,27 @@ def check_ibans(count, rng):
             elif ours["valid"] and ours["bank_code"] != schwifty.IBAN(compact, validate_bban=False).bank_code:
                 bad += 1
                 print("IBAN bank code differs:", repr(text))
+    # The formula gives check digits 02 to 98. The same account with 97 added or taken away (99, 00, 01)
+    # also leaves remainder 1. schwifty turns such a twin down; python-stdnum 2.2 lets it pass, so it is
+    # not asked here.
+    twins = 0
+    while twins < count:
+        good = uv.build_iban("%03d" % rng.randrange(1000), "%016d" % rng.randrange(10 ** 16))
+        twin = {"02": "99", "97": "00", "98": "01"}.get(good[2:4])
+        if not twin:
+            continue
+        twins += 1
+        for text in (good, "AE" + twin + good[4:]):
+            seen += 1
+            ours = uv.validate_iban(text)["valid"]
+            try:
+                schwifty.IBAN(text, validate_bban=False)
+                ref = True
+            except Exception:
+                ref = False
+            if ours != ref or ours != (text == good):
+                bad += 1
+                print("IBAN check digits differ:", text, "ours", ours, "schwifty", ref)
     return seen, bad
 
 

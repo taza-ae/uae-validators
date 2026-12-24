@@ -42,6 +42,7 @@ looked up in the authority's register, and the list is not published here.
 |---|---|---|
 | `AE`, 2 check digits, 3-digit bank code, 16-digit account: 23 characters | Official | [Swift IBAN registry](https://www.swift.com/standards/data-standards/iban-international-bank-account-number) (`AE2!n3!n16!n`); [Central Bank of the UAE](https://centralbank.ae/en/our-operations/payments-and-settlements/regulations-and-standards/iban/) |
 | Check digits by ISO 13616 / ISO 7064 MOD 97-10 | Official | Swift IBAN registry |
+| Check digits 00, 01 and 99 are refused | Follows from the formula: 98 minus a remainder of 0 to 96 is 02 to 98 | ISO 13616, the calculation of the check digits; Swift IBAN registry |
 | Which bank a code belongs to | No official public list found | the code is returned, no bank is named |
 
 ## Phone numbers

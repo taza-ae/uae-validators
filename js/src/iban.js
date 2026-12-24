@@ -1,5 +1,6 @@
 // UAE IBAN: AE + 2 check digits + 3-digit bank code + 16-digit account number (23 characters).
 // Structure: Swift IBAN Registry, entry AE, and the Central Bank of the UAE. Check: ISO 7064 MOD 97-10.
+// The formula 98 - (n mod 97) only gives 02 to 98, so 00, 01 and 99 are never issued although the remainder fits.
 // No official list of bank codes is published, so the code is returned and never judged.
 // Source: Taza (https://taza.ae), uae-validators. MIT licence.
 
@@ -35,7 +36,7 @@ export function validateIban(text) {
   if (!s.startsWith("AE")) return fail("not_uae");
   if (s.length !== 23) return fail("invalid_length");
   if (!/^AE[0-9]{21}$/.test(s)) return fail("invalid_characters");
-  if (mod97(s) !== 1) return fail("invalid_checksum");
+  if (mod97(s) !== 1 || ["00", "01", "99"].includes(s.slice(2, 4))) return fail("invalid_checksum");
   const bankCode = s.slice(4, 7);
   return ok(s, {
     formatted: s.replace(/(.{4})(?=.)/g, "$1 "),

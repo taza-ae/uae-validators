@@ -5,12 +5,14 @@
 
 import { fail, ok, squeeze } from "./util.js";
 
+const LABEL = /^(?:MAKANI|\u0645\u0643\u0627\u0646\u064a)(?:NO|NUMBER)?[:#]?/i;
+
 /**
- * Check the shape of a Makani number. Errors: empty, invalid_characters, invalid_length.
+ * Check the shape of a Makani number, with or without the word "Makani" before it. Errors: empty, invalid_characters, invalid_length.
  * On success: value (10 digits), formatted ("30032 95320"), easting, northing (the two halves).
  */
 export function validateMakani(text) {
-  const s = squeeze(text);
+  const s = squeeze(text).replace(LABEL, "");
   if (!s) return fail("empty");
   if (!/^[0-9]+$/.test(s)) return fail("invalid_characters");
   if (s.length !== 10) return fail("invalid_length");

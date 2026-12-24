@@ -9,6 +9,7 @@ import re
 
 from ._util import fail, ok, squeeze
 
+_LABEL = re.compile(r"^(?:MAKANI|\u0645\u0643\u0627\u0646\u064a)(?:NO|NUMBER)?[:#]?", re.I | re.A)
 _DIGITS = re.compile(r"^[0-9]+$")
 
 
@@ -17,7 +18,7 @@ def validate_makani(text):
 
     On success: value (10 digits), formatted ("30032 95320"), easting, northing (the two halves).
     """
-    s = squeeze(text)
+    s = _LABEL.sub("", squeeze(text))
     if not s:
         return fail("empty")
     if not _DIGITS.match(s):

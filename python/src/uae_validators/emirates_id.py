@@ -10,6 +10,7 @@ import re
 
 from ._util import fail, luhn_digit, luhn_valid, ok, squeeze
 
+_LABEL = re.compile(r"^(?:EMIRATES)?ID(?:NO|NUMBER)?[:#]?", re.I | re.A)
 _DIGITS = re.compile(r"[0-9]+")
 _BODY = re.compile(r"[0-9]{14}")
 # Stand-ins used in Abu Dhabi health claims for a patient without a card (Department of Health).
@@ -32,7 +33,7 @@ def validate_emirates_id(text, check_digit="report"):
     """
     if check_digit not in ("report", "require"):
         raise ValueError("unknown check_digit option: %s" % (check_digit,))
-    s = squeeze(text)
+    s = _LABEL.sub("", squeeze(text))
     if not s:
         return fail("empty")
     if not _DIGITS.fullmatch(s):

@@ -9,8 +9,10 @@ import { fail, luhnDigit, luhnValid, ok, squeeze } from "./util.js";
 // Stand-ins used in Abu Dhabi health claims for a patient without a card (Department of Health).
 const PLACEHOLDERS = new Set(["0", "1", "2", "9"].map((d) => d.repeat(15)));
 
+const LABEL = /^(?:EMIRATES)?ID(?:NO|NUMBER)?[:#]?/i;
+
 /**
- * Check an Emirates ID number written with or without hyphens or spaces.
+ * Check an Emirates ID number written with or without hyphens or spaces, or the words "Emirates ID" before it.
  *
  * The rules that reject are the ones the issuing authority has stated: 15 digits, starting 784.
  * The last digit matches the Luhn formula on most cards, but the authority has never published
@@ -25,7 +27,7 @@ const PLACEHOLDERS = new Set(["0", "1", "2", "9"].map((d) => d.repeat(15)));
  */
 export function validateEmiratesId(text, { checkDigit = "report" } = {}) {
   if (checkDigit !== "report" && checkDigit !== "require") throw new Error(`unknown checkDigit option: ${checkDigit}`);
-  const s = squeeze(text);
+  const s = squeeze(text).replace(LABEL, "");
   if (!s) return fail("empty");
   if (!/^[0-9]+$/.test(s)) return fail("invalid_characters");
   if (s.length !== 15) return fail("invalid_length");

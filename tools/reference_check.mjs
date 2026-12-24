@@ -96,5 +96,23 @@ for (let i = 0; i < count; i++) {
     }
   }
 }
+// The formula gives check digits 02 to 98. The same account with 97 added or taken away (99, 00, 01) also leaves
+// remainder 1, and only a separate test turns it down. One IBAN in 32 or so has such a twin, so they are built here.
+let twins = 0;
+for (let i = 0; twins < count; i++) {
+  const good = buildIban(digits(3), digits(16));
+  const twin = { "02": "99", 97: "00", 98: "01" }[good.slice(2, 4)];
+  if (!twin) continue;
+  twins++;
+  for (const text of [good, `AE${twin}${good.slice(4)}`]) {
+    ibanSeen++;
+    const ours = validateIban(text).valid;
+    const ref = isValidIBAN(text);
+    if (ours !== ref || ours !== (text === good)) {
+      ibanBad++;
+      console.log("IBAN check digits differ:", text, "ours", ours, "ibantools", ref);
+    }
+  }
+}
 console.log(`IBANs: ${ibanSeen} inputs, ${ibanBad} disagreements`);
 process.exit(bad + ibanBad ? 1 : 0);

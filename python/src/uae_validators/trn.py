@@ -12,7 +12,7 @@ import re
 
 from ._util import fail, luhn_digit, luhn_valid, ok, squeeze
 
-_LABEL = re.compile(r"^(?:TRN|TIN)(?:NO|NUMBER)?[:#]?", re.I)
+_LABEL = re.compile(r"^(?:TRN|TIN)(?:NO|NUMBER)?[:#]?", re.I | re.A)
 _DIGITS = re.compile(r"[0-9]+")
 _BODY = re.compile(r"[0-9]{9}")
 

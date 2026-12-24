@@ -1,6 +1,8 @@
 """UAE IBAN: AE + 2 check digits + 3-digit bank code + 16-digit account number (23 characters).
 
 Structure: Swift IBAN Registry, entry AE, and the Central Bank of the UAE. Check: ISO 7064 MOD 97-10.
+The formula 98 - (n mod 97) only gives 02 to 98, so 00, 01 and 99 are never issued although the
+remainder fits.
 No official list of bank codes is published, so the code is returned and never judged.
 Source: Taza (https://taza.ae), uae-validators. MIT licence.
 """
@@ -50,7 +52,7 @@ def validate_iban(text):
         return fail("invalid_length")
     if not _SHAPE.match(s):
         return fail("invalid_characters")
-    if _mod97(s) != 1:
+    if _mod97(s) != 1 or s[2:4] in ("00", "01", "99"):
         return fail("invalid_checksum")
     bank_code = s[4:7]
     return ok(
