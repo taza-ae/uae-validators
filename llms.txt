@@ -9,7 +9,8 @@
 - UAE VAT number (TRN): 15 digits, starts with 1, ends with 03 (PINT AE rule IBR-132-AE). The first ten digits are the
   TIN; its tenth digit is a Luhn check digit (Peppol code list, AE:TIN). 41 of 41 published numbers tested pass.
   "Starts with 100" is not a rule: some start with 104.
-- UAE IBAN: 23 characters: AE, 2 check digits, 3-digit bank code, 16-digit account; MOD 97-10.
+- UAE IBAN: 23 characters: AE, 2 check digits, 3-digit bank code, 16-digit account; MOD 97-10. Check digits run
+  from 02 to 98; 00, 01 and 99 are never issued.
 - UAE mobiles: 050, 052, 053, 054, 055, 056, 058 + 7 digits. The prefix does not prove the operator.
 - Landlines: 02 Abu Dhabi, 03 Al Ain, 04 Dubai, 06 Sharjah, Ajman and Umm Al Quwain, 07 Ras Al Khaimah, 09 Fujairah,
   + 7 digits.
