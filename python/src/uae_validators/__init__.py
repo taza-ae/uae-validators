@@ -26,7 +26,7 @@ from .plate import format_plate, is_plate, plate_codes, validate_plate
 from .po_box import format_po_box, is_po_box, validate_po_box
 from .trn import format_trn, is_tin, is_trn, sample_trn, validate_tin, validate_trn
 
-__version__ = "1.0.1"
+__version__ = "1.0.2"
 
 __all__ = [
     "COUNTRY",

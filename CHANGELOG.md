@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+No change to the data, the tables or the code: the release that is archived on Zenodo, so that this work can be cited
+by DOI.
+
 ## 1.0.1
 
 - IBAN: the check digits 00, 01 and 99 are refused. The formula gives 02 to 98 only, but the remainder of such a number
