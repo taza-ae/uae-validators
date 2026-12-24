@@ -15,6 +15,7 @@ version: "1.0.2"
 date-released: "2026-12-24"
 url: "https://github.com/taza-ae/uae-validators"
 repository-code: "https://github.com/taza-ae/uae-validators"
+doi: "10.5281/zenodo.25604641"
 license: MIT
 keywords:
   - UAE

@@ -4,6 +4,8 @@
 
 # uae-validators: Emirates ID, TRN, IBAN, phone and plate checks
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25604641.svg)](https://doi.org/10.5281/zenodo.25604641)
+
 Check and format the numbers people type into UAE forms: Emirates ID, tax registration number (TRN and TIN), IBAN,
 mobile and landline, vehicle plate, P.O. Box, emirate, Makani. JavaScript and Python with the same answers, no
 dependencies, no network. Every rule links to the official document it comes from, and where nothing official exists
@@ -26,6 +28,8 @@ from uae_validators import validate_iban, validate_plate
 validate_iban("AE07 0331 2345 6789 0123 456")["valid"]   # True (the example in Swift's IBAN registry)
 validate_plate("Dubai", "A", 12345)["value"]             # 'Dubai A 12345'
 ```
+
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25604641)
 
 ## Three rules that are often wrong
 
@@ -155,11 +159,13 @@ Apps, websites, AI products and articles that use this library: please show this
 
 > Source: Taza (https://taza.ae), uae-validators
 
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25604641
+
 Code is under the [MIT licence](LICENSE); texts under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## How to cite
 
-> Taza, "uae-validators: checks for UAE identity, tax, bank, phone and plate numbers", https://github.com/taza-ae/uae-validators.
+> Taza, "uae-validators: checks for UAE identity, tax, bank, phone and plate numbers", https://github.com/taza-ae/uae-validators, https://doi.org/10.5281/zenodo.25604641.
 
 The citation is also in [`CITATION.cff`](CITATION.cff): GitHub's **Cite this repository** button gives it in APA
 and BibTeX.
