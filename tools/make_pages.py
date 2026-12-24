@@ -77,7 +77,7 @@ def snake(name):
 def page(language):
     full = (ROOT / "README.md").read_text(encoding="utf-8")
     cover = full[:full.index("# uae-validators")]
-    intro = re.search(r"(?ms)^# uae-validators.*?\n\n(.*?)\n\n", full).group(1)
+    intro = re.search(r"(?ms)^# uae-validators.*?\n\n(?:\[!\[DOI\][^\n]*\n\n)?(.*?)\n\n", full).group(1)
     npm = language == "js"
     install = "```bash\n%s install uae-validators\n```" % ("npm" if npm else "pip")
     needs = "Node 18 or newer, or any modern browser. TypeScript types included." if npm else "Python 3.9 or newer, typed."

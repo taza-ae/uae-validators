@@ -131,4 +131,6 @@ Apps, websites, AI products and articles that use this library: please show this
 
 > Source: Taza (https://taza.ae), uae-validators
 
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25604641
+
 Code is under the [MIT licence](https://github.com/taza-ae/uae-validators/blob/main/LICENSE); texts under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
