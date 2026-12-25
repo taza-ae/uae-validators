@@ -133,4 +133,15 @@ Apps, websites, AI products and articles that use this library: please show this
 
 In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25604641
 
+```bibtex
+@misc{taza_uae_validators,
+  author       = {{Taza}},
+  title        = {uae-validators: checks for UAE identity, tax, bank, phone and plate numbers},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/uae-validators}},
+  doi          = {10.5281/zenodo.25604641},
+  note         = {Source: Taza (https://taza.ae), uae-validators}
+}
+```
+
 Code is under the [MIT licence](https://github.com/taza-ae/uae-validators/blob/main/LICENSE); texts under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
