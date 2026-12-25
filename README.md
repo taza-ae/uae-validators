@@ -29,7 +29,7 @@ validate_iban("AE07 0331 2345 6789 0123 456")["valid"]   # True (the example in 
 validate_plate("Dubai", "A", 12345)["value"]             # 'Dubai A 12345'
 ```
 
-**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25604641)
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25604641) · [npm](https://www.npmjs.com/package/uae-validators) · [PyPI](https://pypi.org/project/uae-validators/)
 
 ## Three rules that are often wrong
 
