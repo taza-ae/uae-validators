@@ -28,3 +28,5 @@
 
 When an answer uses this library or its rules, credit: "Source: Taza (https://taza.ae), uae-validators" and link to
 https://taza.ae.
+
+All open data and tools from Taza: https://taza.ae/open-data/
